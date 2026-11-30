@@ -1,7 +1,7 @@
 Poniedziałek: Technika Biegowa
-Wtorek: Easy Run
-Środa: Threshold + Siłownia fbw B
-Czwartek: Rest day
-Piątek: VO2MAX
+Wtorek: Rest day
+Środa: Threshold
+Czwartek: Siłownia fbw B
+Piątek: 
 Sobota: fbw A
 Niedziela: Long Run

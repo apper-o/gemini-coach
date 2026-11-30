@@ -1,5 +1,5 @@
 {
-    "phase": "Build",
+    "phase": "Deload",
     "primary_goal": {
         "target": "800m",
         "date": "2027-05-30"
