@@ -1,54 +1,74 @@
-# AUDYT DZIENNY: 2026-12-05 (Sobota, 2026-12-05)
-- Typ dnia: REGENERACJA
-- Bieg: NIE (0.00 km, sesje: 0)
-- Typ treningu biegowego: Brak biegu
-- Struktura biegu: Brak
+# AUDYT DZIENNY: 2026-12-06 (Niedziela, 2026-12-06)
+- Typ dnia: BIEG
+- Bieg: TAK (8.01 km, sesje: 1)
+- Typ treningu biegowego: Long Run ciągły (zrealizowany jako bieg regeneracyjny w Z1)
+- Struktura biegu: Rozgrzewka: Brak | Główna seria: 8.01 km (Long Run ciągły (zrealizowany jako bieg regeneracyjny w Z1)) | Schłodzenie: Brak
 - Siłownia: NIE
 - Partie mięśniowe (siłownia): BRAK
 
-## Biometria regeneracyjna i bilans dnia (Sobota, 2026-12-05):
-- HRV (miniona noc przed treningiem): 57 ms (Średnia 7-dniowa: 51 ms, Norma bazowa: 44–56 ms)
-- RHR (miniona noc przed treningiem): 52 bpm (Średnia 7-dniowa: 53 bpm, odchylenie: -1 bpm)
-- Sen (miniona noc przed treningiem): 90/100 (Czas: 8h 8m, Głęboki: 1h 23m, REM: 1h 18m)
-- Średni stres snu: 12
-- Poranne Body Battery (bufor startowy): 100/100
-- Body Battery pod koniec dnia: 42/100
-- Całodzienny stres: 25/100
-- Kroki (cały dzień): 9243 (aktywne: 548 kcal)
+## Biometria regeneracyjna i bilans dnia (Niedziela, 2026-12-06):
+- HRV (miniona noc przed treningiem): 58 ms (Średnia 7-dniowa: 51 ms, Norma bazowa: 44–56 ms)
+- RHR (miniona noc przed treningiem): 54 bpm (Średnia 7-dniowa: 53 bpm, odchylenie: +1 bpm)
+- Sen (miniona noc przed treningiem): 87/100 (Czas: 7h 26m, Głęboki: 1h 58m, REM: 1h 32m)
+- Średni stres snu: 13
+- Poranne Body Battery (bufor startowy): 96/100
+- Body Battery pod koniec dnia: 38/100
+- Całodzienny stres: 26/100
+- Kroki (cały dzień): 12795 (aktywne: 693 kcal)
 
-## Ocena trenera i adaptacja na dzień Niedziela, 2026-12-06:
-## 1. AUDYT DNIA REGENERACYJNEGO (REST DAY): Sobota, 2026-12-05
+## Zarejestrowane aktywności:
+### Jednostka 1 [Start: 14:23]: Warsaw Running
+- Warunki pogodowe: Temperatura: -1.7°C (odczuwalna: -5.0°C) | Wiatr: 6.0 km/h w | Wilgotność: 96% | Warunki: Drizzle
+- Dystans: 8.01 km | Czas: 48.7 min | Średnie tempo: 6:05 min/km
+- Tętno: Średnie 142 bpm | Max 151 bpm
+- Training Effect: Aerobowy 3.0/5.0 (AEROBIC_BASE) | Beztlenowy 0.0/5.0
+- Biomechanika: Średnia kadencja 173 spm, Krok 0.96 m, Kontakt z podłożem 269.0 ms, Odchylenie pionowe 8.17 cm
 
-| Wskaźnik | Wartość | Zakres optymalny | Status |
+#### Splity:
+| Km | Dystans [km] | Czas | Tempo [/km] | GAP [/km] | HR śr/max [bpm] | Kadencja [spm] | Krok [m] | GCT [ms] | VO [cm] | Moc [W] | Wznios/Spadek [m] |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 1 | 1.00 | 6:18 | 6:19 | 6:08 | 139/149 | 169 | 0.93 | 271.7 | 8.07 | 306 | +9/-6 |
+| 2 | 1.00 | 6:10 | 6:10 | 6:11 | 141/146 | 172 | 0.95 | 272.0 | 8.25 | 299 | +1/-5 |
+| 3 | 1.00 | 5:53 | 5:53 | 5:51 | 145/148 | 174 | 0.98 | 265.5 | 8.23 | 316 | +1/-2 |
+| 4 | 1.00 | 6:05 | 6:05 | 6:01 | 143/150 | 173 | 0.95 | 269.5 | 8.17 | 317 | +3/-0 |
+| 5 | 1.00 | 5:39 | 5:40 | 5:41 | 146/151 | 175 | 1.00 | 262.0 | 8.25 | 330 | +2/-3 |
+| 6 | 1.00 | 6:09 | 6:10 | 6:11 | 141/148 | 172 | 0.94 | 271.1 | 8.14 | 311 | +2/-1 |
+| 7 | 1.00 | 6:25 | 6:26 | 6:14 | 141/149 | 172 | 0.93 | 272.0 | 8.08 | 314 | +6/-6 |
+| 8 | 1.00 | 5:56 | 5:56 | 5:56 | 141/148 | 174 | 0.97 | 267.0 | 8.19 | 318 | +1/-2 |
+
+## Ocena trenera i adaptacja na dzień Poniedziałek, 2026-12-07:
+## 1. AUDYT JEDNOSTKI BIEGOWEJ: Niedziela, 2026-12-06
+
+| Parametr | Plan | Realizacja | Odchylenie |
 |:---|:---:|:---:|:---:|
-| Kroki (NEAT) | 9243 (aktywne: 548 kcal) | 6 000 – 10 000 | Optymalny |
-| Stres dzienny | 25/100 | < 25 | Optymalny |
-| Bilans Body Battery | 100/100 -> 42/100 | Δ < 35 pkt | Podwyższony drenaż (Δ 58 pkt) |
-| Nocne HRV / RHR | 57 ms / 52 bpm | [44–56 ms] / 53 bpm | Pełna gotowość ANS |
+| Dystans [km] | 9.50 | 8.01 | -1.49 km (-15.7%) |
+| Średnie tempo [min/km] | 5:35-5:45 | 6:05 | +0:20 do +0:30 min/km (wolniej) |
 
-* **Typ dnia:** Pełna regeneracja / Rest Day (niezrealizowana jednostka siłowa FBW A)
-* **Mocne strony odnowy:**
-Głęboka regeneracja nocna (SleepScore 90/100, 8h 08m snu z niskim stresem nocnym 12), która zapewniła pełne doładowanie Body Battery do 100 pkt.
-Stabilne wskaźniki autonomicznego układu nerwowego (HRV 57 ms przy RHR 52 bpm), świadczące o dominacji układu przywspółczulnego i braku ukrytego zmęczenia.
-* **Błędy i zakłócenia:**
-Drenaż Body Battery na poziomie 58 pkt przy braku wykonanego treningu; wynikał z całodziennej aktywności niesportowej (9243 kroki), co lekko obniżyło zasoby energetyczne na koniec dnia.
-* **Kontekst fizjologiczny:**
-Brak sesji siłowej pozwolił na pełną resyntezę glikogenu oraz całkowite wygaszenie mikrourazów mięśniowych po piątkowym biegu. Układ ruchu nie został obciążony pracą ekscentryczną ani skocznościową, co stawia aparat więzadłowo-ścięgnisty w optymalnym stanie przed niedzielnym wybieganiem.
-* **Podsumowanie i gotowość na jutro:**
-Dzień przyniósł skuteczną, pasywną regenerację obwodową mimo podwyższonego dziennego drenażu energii. Organizm jest w pełni wypoczęty i gotowy na niedzielną objętość tlenową.
+* **Typ treningu:** Long Run ciągły (zrealizowany jako bieg regeneracyjny w Z1)
+* **Mocne strony:**
+Ekonomiczny profil tętna i brak dryfu: Średnie HR wyniosło 142 bpm (78% LTHR, strefa Z1), a tętno pozostało stabilne przez cały bieg (141 bpm na km 2, 6, 7 i 8), co potwierdza brak zmęczenia sercowo-naczyniowego.
+Stabilna kadencja bazowa: Średnia kadencja 173 spm idealnie mieści się w korytarzu referencyjnym dla biegów spokojnych (165–175 spm) i nie uległa załamaniu w końcowej fazie biegu.
+* **Błędy i korekty:**
+Decyzyjne (Niedotrzymanie strefy intensywności i objętości): Skrócenie jednostki o 1.49 km oraz realizacja biegu w strefie regeneracyjnej Z1 (tempo 6:05 min/km, HR 142 bpm) zamiast w docelowej strefie tlenowej Z2 (plan: 5:35–5:45 min/km, HR 148–154 bpm). Korekta: Na biegach ciągłych trzymaj zadaną intensywność tętna Z2; w trudnych warunkach zimowych priorytetem jest czas trwania i strefa HR, a nie skracanie objętości bez wyraźnego powodu bólowego.
+Biomechaniczne (Podwyższony wskaźnik odchylenia pionowego): Wartość VR na poziomie 8.59% (powyżej normy 7.5–8.5%) przy tempie 6:05 min/km wskazuje na niepotrzebne kierowanie wektora siły w górę zamiast w przód. Korekta: Wyobraź sobie niski sufit tuż nad głową i wypychaj środek ciężkości płasko z biodra, skracając fazę wznoszenia.
+* **Kontekst fizjologiczny i środowiskowy:**
+Trudne warunki termiczne i nawierzchniowe (-1.7°C, odczuwalna -5.0°C, mżawka, wilgotność 96%): Śliska nawierzchnia i niska temperatura wymusiły asekuracyjny krok (długość 0.96 m, GCT 269 ms przy górnej granicy normy). Wniosek: Zachowawczy bieg zminimalizował ryzyko poślizgu i kontuzji, lecz zdegradował bodziec budowania bazy tlenowej Z2 do jednostki czysto regeneracyjnej.
+* **Podsumowanie i wnioski:**
+Trening zrealizowany ze znacznym niedomiarem objętości i intensywności, de facto stanowiący lekki rozruch regeneracyjny w Z1. Jednostka nie wywołała planowanej adaptacji w strefie Z2, jednak w kontekście fazy deload pozwoliła na podtrzymanie tonusu mięśniowego bez naruszenia zasobów glikogenu. Brak zmęczenia obwodowego i metabolicznego stanowi optymalny punkt wyjścia do poniedziałkowej pracy nad dynamiką i sztywnością stawu skokowego (rytmy 6 x 80 m).
 
-## 2. STAN ZASOBÓW I BILANS HOMEOSTAZY
+## 2. STAN ZASOBÓW I KOSZT METABOLICZNY
 
-- **Stan układu ruchu**: Pełne wyciszenie napięć mięśniowo-powięziowych; brak obciążenia siłowego oznacza świeże podudzia oraz brak bolesności powysiłkowej w taśmie tylnej.
-- **Równowaga autonomiczna (ANS)**: Układ nerwowy znajduje się w stanie zrównoważonym z przewagą tonusu przywspółczulnego, bez cech przestymulowania czy przeciążenia centralnego.
+- **Drenaż fizjologiczny**: Koszt mięśniowy i metaboliczny minimalny (Aerobic TE 3.0, HR śr. 142 bpm); brak długu tlenowego i pełna ochrona zasobów glikogenu.
+- **Bilans układu nerwowego**: Układ autonomiczny pozostaje w pełnej równowadze parasympatycznej (nocne HRV 58 ms przy bazie 44–56 ms, RHR 54 bpm, niski stres dzienny 26/100).
 
 ## 3. PROTOKÓŁ REGENERACJI (WIECZÓR I NOC)
-- **Odżywianie i nawodnienie**: Zadbaj o lekkostrawną kolację bogatą w węglowodany złożone pod jutrzejszy bieg ciągły oraz wypij min. 500 ml wody z elektrolitami przed snem.
+- **Odżywianie i nawodnienie**: Zbilansowana kolacja węglowodanowo-białkowa (ok. 1.2 g węglowodanów/kg m.c. i 30 g białka) oraz 500 ml płynów z elektrolitami uzupełni straty z chłodnego otoczenia.
 - **Mobilność i regeneracja tkankowa**:
-  - Dodać / Wydłużyć: Couch Stretch (0:45/stronę) w celu otwarcia zginaczy bioder oraz Downward Dog (0:45) dla dynamicznego rozluźnienia rozcięgna i łydek.
-  - Pominąć / Skrócić: Rolowanie powięziowe (SMR) – zbędne przy braku mikrourazów treningowych; unikaj nadmiernego tonizowania mięśni przed biegiem.
-- **Wyciszenie i higiena snu**: Odstaw ekrany emitujące niebieskie światło minimum 45 minut przed snem i utrzymuj sypialnię w temperaturze 18–19°C, by utrzymać doskonałą architekturę snu z poprzedniej nocy.
+  - Dodać / Wydłużyć: Soleus Wall Stretch (0:45/stronę) i Downward Dog (0:45) w celu rozluźnienia podudzi i rozcięgna podeszwowego po bieganiu na śliskiej nawierzchni.
+  - Pominąć / Skrócić: Rolowanie powięziowe (SMR) czwórogłowych i kulszowych skrócić do minimum, aby nie rozbijać wstępnego napięcia mięśniowego przed poniedziałkowymi rytmami.
+- **Wyciszenie i higiena snu**: Wykonaj Child's Pose (1:00) dla dekompresji lędźwi i wywietrz sypialnię do temperatury 17–18°C, co wesprze fazę snu głębokiego.
 
-## 4. OCENA GOTOWOŚCI I DECYZJA NA DZIEŃ: Niedziela, 2026-12-06
-* **Decyzja wykonawcza (Niedziela, 2026-12-06):** Realizacja planu: Long Run ciągły 9.5 km w Z2 (tempo 5:35-5:45 min/km, HR 148-154 bpm, strefa Z2) | Cel: Utrzymanie równej kadencji (~175 spm) i rygorystyczna kontrola tętna poniżej 154 bpm bez przyspieszania w końcówce.
-* **Uzasadnienie fizjologiczne:** Wypoczęte mięśnie i wysoka równowaga ANS pozwalają na bezpieczną realizację tlenowej objętości bazowej. Bieg w strefie Z2 efektywnie pobudzi gęstość mitochondriów i kapilaryzację bez generowania kwasicy mleczanowej.
+## 4. OCENA GOTOWOŚCI I DYREKTYWA NA DZIEŃ: Niedziela, 2026-12-06
+
+* **DECYZJA ADAPTACYJNA:** [PEŁNA GOTOWOŚĆ]
+* **Uzasadnienie fizjologiczne:** Mikrocykl deload zamknięty z minimalnym kosztem fizjologicznym; wysoki bufor autonomiczny (HRV 58 ms, RHR 54 bpm) oraz niska intensywność niedzielnego biegu (HR 142 bpm, 8.01 km) gwarantują pełną regenerację CUN i zasobów energetycznych pod kątem poniedziałkowych akcentów dynamicznych na trawie/bieżni.
