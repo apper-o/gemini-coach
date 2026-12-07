@@ -1,74 +1,63 @@
-# AUDYT DZIENNY: 2026-12-06 (Niedziela, 2026-12-06)
+# AUDYT DZIENNY: 2026-12-07 (Poniedziałek, 2026-12-07)
 - Typ dnia: BIEG
-- Bieg: TAK (8.01 km, sesje: 1)
-- Typ treningu biegowego: Long Run ciągły (zrealizowany jako bieg regeneracyjny w Z1)
-- Struktura biegu: Rozgrzewka: Brak | Główna seria: 8.01 km (Long Run ciągły (zrealizowany jako bieg regeneracyjny w Z1)) | Schłodzenie: Brak
+- Bieg: TAK (0.94 km, sesje: 1)
+- Typ treningu biegowego: Technika biegowa (przerwana rozgrzewka)
+- Struktura biegu: Rozgrzewka: Brak | Główna seria: 0.94 km (Technika biegowa (przerwana rozgrzewka)) | Schłodzenie: Brak
 - Siłownia: NIE
 - Partie mięśniowe (siłownia): BRAK
 
-## Biometria regeneracyjna i bilans dnia (Niedziela, 2026-12-06):
-- HRV (miniona noc przed treningiem): 58 ms (Średnia 7-dniowa: 51 ms, Norma bazowa: 44–56 ms)
-- RHR (miniona noc przed treningiem): 54 bpm (Średnia 7-dniowa: 53 bpm, odchylenie: +1 bpm)
-- Sen (miniona noc przed treningiem): 87/100 (Czas: 7h 26m, Głęboki: 1h 58m, REM: 1h 32m)
+## Biometria regeneracyjna i bilans dnia (Poniedziałek, 2026-12-07):
+- HRV (miniona noc przed treningiem): 56 ms (Średnia 7-dniowa: 52 ms, Norma bazowa: 44–56 ms)
+- RHR (miniona noc przed treningiem): 52 bpm (Średnia 7-dniowa: 53 bpm, odchylenie: -1 bpm)
+- Sen (miniona noc przed treningiem): 82/100 (Czas: 6h 34m, Głęboki: 1h 36m, REM: 1h 8m)
 - Średni stres snu: 13
-- Poranne Body Battery (bufor startowy): 96/100
-- Body Battery pod koniec dnia: 38/100
-- Całodzienny stres: 26/100
-- Kroki (cały dzień): 12795 (aktywne: 693 kcal)
+- Poranne Body Battery (bufor startowy): 88/100
+- Body Battery pod koniec dnia: 32/100
+- Całodzienny stres: 30/100
+- Kroki (cały dzień): 2979 (aktywne: 108 kcal)
 
 ## Zarejestrowane aktywności:
-### Jednostka 1 [Start: 14:23]: Warsaw Running
-- Warunki pogodowe: Temperatura: -1.7°C (odczuwalna: -5.0°C) | Wiatr: 6.0 km/h w | Wilgotność: 96% | Warunki: Drizzle
-- Dystans: 8.01 km | Czas: 48.7 min | Średnie tempo: 6:05 min/km
-- Tętno: Średnie 142 bpm | Max 151 bpm
-- Training Effect: Aerobowy 3.0/5.0 (AEROBIC_BASE) | Beztlenowy 0.0/5.0
-- Biomechanika: Średnia kadencja 173 spm, Krok 0.96 m, Kontakt z podłożem 269.0 ms, Odchylenie pionowe 8.17 cm
+### Jednostka 1 [Start: 18:07]: Warsaw Running
+- Warunki pogodowe: Temperatura: 0.6°C | Wiatr: 4.0 km/h wsw | Wilgotność: 98% | Warunki: Mist
+- Dystans: 0.94 km | Czas: 6.7 min | Średnie tempo: 7:11 min/km
+- Tętno: Średnie 146 bpm | Max 156 bpm
+- Training Effect: Aerobowy 1.1/5.0 (RECOVERY) | Beztlenowy 0.0/5.0
+- Biomechanika: Średnia kadencja 172 spm, Krok 0.85 m, Kontakt z podłożem 273.3 ms, Odchylenie pionowe 7.64 cm
 
 #### Splity:
 | Km | Dystans [km] | Czas | Tempo [/km] | GAP [/km] | HR śr/max [bpm] | Kadencja [spm] | Krok [m] | GCT [ms] | VO [cm] | Moc [W] | Wznios/Spadek [m] |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| 1 | 1.00 | 6:18 | 6:19 | 6:08 | 139/149 | 169 | 0.93 | 271.7 | 8.07 | 306 | +9/-6 |
-| 2 | 1.00 | 6:10 | 6:10 | 6:11 | 141/146 | 172 | 0.95 | 272.0 | 8.25 | 299 | +1/-5 |
-| 3 | 1.00 | 5:53 | 5:53 | 5:51 | 145/148 | 174 | 0.98 | 265.5 | 8.23 | 316 | +1/-2 |
-| 4 | 1.00 | 6:05 | 6:05 | 6:01 | 143/150 | 173 | 0.95 | 269.5 | 8.17 | 317 | +3/-0 |
-| 5 | 1.00 | 5:39 | 5:40 | 5:41 | 146/151 | 175 | 1.00 | 262.0 | 8.25 | 330 | +2/-3 |
-| 6 | 1.00 | 6:09 | 6:10 | 6:11 | 141/148 | 172 | 0.94 | 271.1 | 8.14 | 311 | +2/-1 |
-| 7 | 1.00 | 6:25 | 6:26 | 6:14 | 141/149 | 172 | 0.93 | 272.0 | 8.08 | 314 | +6/-6 |
-| 8 | 1.00 | 5:56 | 5:56 | 5:56 | 141/148 | 174 | 0.97 | 267.0 | 8.19 | 318 | +1/-2 |
+| 1 | 0.94 | 6:43 | 7:11 | 6:39 | 146/156 | 172 | 0.85 | 273.3 | 7.64 | 279 | +3/-0 |
 
-## Ocena trenera i adaptacja na dzień Poniedziałek, 2026-12-07:
-## 1. AUDYT JEDNOSTKI BIEGOWEJ: Niedziela, 2026-12-06
+## Ocena trenera i adaptacja na dzień Wtorek, 2026-12-08:
+## 1. AUDYT JEDNOSTKI BIEGOWEJ: Poniedziałek, 2026-12-07
 
 | Parametr | Plan | Realizacja | Odchylenie |
 |:---|:---:|:---:|:---:|
-| Dystans [km] | 9.50 | 8.01 | -1.49 km (-15.7%) |
-| Średnie tempo [min/km] | 5:35-5:45 | 6:05 | +0:20 do +0:30 min/km (wolniej) |
+| Dystans [km] | ~5.50 | 0.94 | -4.56 (-83%) |
+| Średnie tempo [min/km] | 6:05 (Z1) / 3:30–3:45 (Z5) | 7:11 | +1:06 |
 
-* **Typ treningu:** Long Run ciągły (zrealizowany jako bieg regeneracyjny w Z1)
-* **Mocne strony:**
-Ekonomiczny profil tętna i brak dryfu: Średnie HR wyniosło 142 bpm (78% LTHR, strefa Z1), a tętno pozostało stabilne przez cały bieg (141 bpm na km 2, 6, 7 i 8), co potwierdza brak zmęczenia sercowo-naczyniowego.
-Stabilna kadencja bazowa: Średnia kadencja 173 spm idealnie mieści się w korytarzu referencyjnym dla biegów spokojnych (165–175 spm) i nie uległa załamaniu w końcowej fazie biegu.
+* **Typ treningu:** Technika biegowa (przerwana rozgrzewka)
 * **Błędy i korekty:**
-Decyzyjne (Niedotrzymanie strefy intensywności i objętości): Skrócenie jednostki o 1.49 km oraz realizacja biegu w strefie regeneracyjnej Z1 (tempo 6:05 min/km, HR 142 bpm) zamiast w docelowej strefie tlenowej Z2 (plan: 5:35–5:45 min/km, HR 148–154 bpm). Korekta: Na biegach ciągłych trzymaj zadaną intensywność tętna Z2; w trudnych warunkach zimowych priorytetem jest czas trwania i strefa HR, a nie skracanie objętości bez wyraźnego powodu bólowego.
-Biomechaniczne (Podwyższony wskaźnik odchylenia pionowego): Wartość VR na poziomie 8.59% (powyżej normy 7.5–8.5%) przy tempie 6:05 min/km wskazuje na niepotrzebne kierowanie wektora siły w górę zamiast w przód. Korekta: Wyobraź sobie niski sufit tuż nad głową i wypychaj środek ciężkości płasko z biodra, skracając fazę wznoszenia.
+  - Decyzyjne (przedwczesne przerwanie jednostki): Skrócenie biegu do 0.94 km w trakcie rozgrzewki bez realizacji części głównej (6 x 80 m) i schłodzenia, przy jednoczesnym braku raportu w notatce zawodnika; w przypadku problemu mięśniowego, złego samopoczucia lub braku czasu bezwzględnie odnotuj przyczynę w dzienniku, a przy braku przeciwwskazań zdrowotnych trzymaj się planu.
+  - Biomechaniczne (nadmierna oscylacja pionowa / wysoki VR): Wskaźnik Vertical Ratio na poziomie 9.05% (przy normie dla spokojnego biegu 7.5–8.5%) oraz wydłużony czas kontaktu z podłożem (GCT 273.3 ms); strata energii na ruch w pionie („podskakiwanie”) zamiast posuwu w przód; wyobraź sobie niski sufit tuż nad głową i kieruj całe pchnięcie z biodra płasko do przodu.
 * **Kontekst fizjologiczny i środowiskowy:**
-Trudne warunki termiczne i nawierzchniowe (-1.7°C, odczuwalna -5.0°C, mżawka, wilgotność 96%): Śliska nawierzchnia i niska temperatura wymusiły asekuracyjny krok (długość 0.96 m, GCT 269 ms przy górnej granicy normy). Wniosek: Zachowawczy bieg zminimalizował ryzyko poślizgu i kontuzji, lecz zdegradował bodziec budowania bazy tlenowej Z2 do jednostki czysto regeneracyjnej.
+  - Niska temperatura (0.6°C), mgła i wilgotność 98% w połączeniu z brakiem wstępnej aktywacji dynamicznej wywołały opóźnioną adaptację układu krążenia – tętno średnie sięgnęło 146 bpm (strefa Z2) przy bardzo wolnym tempie truchtu (7:11 min/km), co wynika z początkowego oporu naczyniowego i kosztu termoregulacji w zimnym, wilgotnym środowisku.
 * **Podsumowanie i wnioski:**
-Trening zrealizowany ze znacznym niedomiarem objętości i intensywności, de facto stanowiący lekki rozruch regeneracyjny w Z1. Jednostka nie wywołała planowanej adaptacji w strefie Z2, jednak w kontekście fazy deload pozwoliła na podtrzymanie tonusu mięśniowego bez naruszenia zasobów glikogenu. Brak zmęczenia obwodowego i metabolicznego stanowi optymalny punkt wyjścia do poniedziałkowej pracy nad dynamiką i sztywnością stawu skokowego (rytmy 6 x 80 m).
+  Jednostka została przerwana na etapie rozgrzewki po niespełna kilometrze (0.94 km), przez co nie zrealizowano żadnego z założeń technicznych ani objętości tlenowej. Brak adnotacji zawodnika uniemożliwia ocenę, czy przyczyną była nagła dysfunkcja mięśniowa, brak czasu, czy błąd zapisu telemetrycznego. Pominięcie pobudzenia nerwowo-mięśniowego w tygodniu deloadu nie narusza bazy tlenowej, lecz pozbawia aparat ruchu adaptacji w zakresie sztywności sprężystej pod kątem dystansów 400m przez płotki i 800m. Bezwzględnie raportuj powody skracania jednostek, aby umożliwić właściwe zarządzanie obciążeniem przed kolejnymi akcentami. W kolejnych biegach wyeliminuj nieekonomiczne podskakiwanie (VR > 9%) na rzecz poziomego wektora siły.
 
 ## 2. STAN ZASOBÓW I KOSZT METABOLICZNY
 
-- **Drenaż fizjologiczny**: Koszt mięśniowy i metaboliczny minimalny (Aerobic TE 3.0, HR śr. 142 bpm); brak długu tlenowego i pełna ochrona zasobów glikogenu.
-- **Bilans układu nerwowego**: Układ autonomiczny pozostaje w pełnej równowadze parasympatycznej (nocne HRV 58 ms przy bazie 44–56 ms, RHR 54 bpm, niski stres dzienny 26/100).
+- **Drenaż fizjologiczny**: Obwodowe zmęczenie mięśniowe po 6.7 minutach truchtu jest zerowe (Aerobic TE 1.1), a zasoby glikogenu mięśniowego pozostały całkowicie nienaruszone.
+- **Bilans układu nerwowego**: Układ autonomiczny wszedł w dzień w optymalnej równowadze (nocne HRV 56 ms na górnej granicy normy, RHR 52 bpm), a mikro-obciążenie biegowe nie wywołało żadnego stresu ośrodkowego.
 
 ## 3. PROTOKÓŁ REGENERACJI (WIECZÓR I NOC)
-- **Odżywianie i nawodnienie**: Zbilansowana kolacja węglowodanowo-białkowa (ok. 1.2 g węglowodanów/kg m.c. i 30 g białka) oraz 500 ml płynów z elektrolitami uzupełni straty z chłodnego otoczenia.
+- **Odżywianie i nawodnienie**: Spożyj zbilansowaną kolację bogatą w pełnowartościowe białko i mikroelementy, bez konieczności zwiększania puli węglowodanów przed dniem wolnym. Zadbaj o standardowe nawodnienie z dodatkiem elektrolitów, uwzględniając suchość powietrza w ogrzewanych pomieszczeniach.
 - **Mobilność i regeneracja tkankowa**:
-  - Dodać / Wydłużyć: Soleus Wall Stretch (0:45/stronę) i Downward Dog (0:45) w celu rozluźnienia podudzi i rozcięgna podeszwowego po bieganiu na śliskiej nawierzchni.
-  - Pominąć / Skrócić: Rolowanie powięziowe (SMR) czwórogłowych i kulszowych skrócić do minimum, aby nie rozbijać wstępnego napięcia mięśniowego przed poniedziałkowymi rytmami.
-- **Wyciszenie i higiena snu**: Wykonaj Child's Pose (1:00) dla dekompresji lędźwi i wywietrz sypialnię do temperatury 17–18°C, co wesprze fazę snu głębokiego.
+  - Dodać / Wydłużyć: Runner's Lunge Twist oraz Couch Stretch (otwarcie taśmy przedniej i torebki stawu biodrowego pod kątem siedzącego trybu dnia).
+  - Pominąć / Skrócić: Rolowanie powięziowe (SMR) o wysokim nacisku – przy braku mikrouszkodzeń mięśniowych głęboka kompresja tkanek jest zbędna.
+- **Wyciszenie i higiena snu**: Zastosuj Child's Pose do wygaszenia napięcia osiowego i torowania spokojnego oddechu przeponowego. Zabezpiecz minimum 8 godzin snu w przewietrzonej sypialni (17–19°C), wspierając fazę deloadu.
 
-## 4. OCENA GOTOWOŚCI I DYREKTYWA NA DZIEŃ: Niedziela, 2026-12-06
-
-* **DECYZJA ADAPTACYJNA:** [PEŁNA GOTOWOŚĆ]
-* **Uzasadnienie fizjologiczne:** Mikrocykl deload zamknięty z minimalnym kosztem fizjologicznym; wysoki bufor autonomiczny (HRV 58 ms, RHR 54 bpm) oraz niska intensywność niedzielnego biegu (HR 142 bpm, 8.01 km) gwarantują pełną regenerację CUN i zasobów energetycznych pod kątem poniedziałkowych akcentów dynamicznych na trawie/bieżni.
+## 4. OCENA GOTOWOŚCI I DECYZJA NA DZIEŃ: Wtorek, 2026-12-08
+* **Decyzja wykonawcza (Wtorek, 2026-12-08):** Realizacja planu: Dzień wolny / Regeneracja pasywna | Cel: 10 minut mobilności kompensacyjnej (otwieranie bioder, pasmo biodrowo-piszczelowe) pod pracę siedzącą oraz minimum 8 godzin snu.
+* **Uzasadnienie fizjologiczne:** Wskaźniki autonomiczne (HRV, RHR) pozostają w normie, a brak realnego obciążenia mięśniowego z poniedziałku nie tworzy długu zmęczeniowego. Utrzymanie zaplanowanego dnia wolnego zapewni pełną superkompensację i optymalną gotowość przed środowym akcentem progowym (3 x 1.0 km w Z4).
