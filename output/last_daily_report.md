@@ -1,58 +1,63 @@
-# AUDYT DZIENNY: 2026-12-09 (Środa, 2026-12-09)
-- Typ dnia: REGENERACJA
+# AUDYT DZIENNY: 2026-12-10 (Czwartek, 2026-12-10)
+- Typ dnia: PŁYWANIE
 - Bieg: NIE (0.00 km, sesje: 0)
 - Typ treningu biegowego: Brak biegu
 - Struktura biegu: Brak
 - Siłownia: NIE
 - Partie mięśniowe (siłownia): BRAK
 
-## Biometria regeneracyjna i bilans dnia (Środa, 2026-12-09):
-- HRV (miniona noc przed treningiem): 54 ms (Średnia 7-dniowa: 53 ms, Norma bazowa: 44–56 ms)
-- RHR (miniona noc przed treningiem): 55 bpm (Średnia 7-dniowa: 53 bpm, odchylenie: +2 bpm)
-- Sen (miniona noc przed treningiem): 82/100 (Czas: 7h 11m, Głęboki: 2h 4m, REM: 1h 1m)
-- Średni stres snu: 13
-- Poranne Body Battery (bufor startowy): 88/100
-- Body Battery pod koniec dnia: 51/100
-- Całodzienny stres: 25/100
-- Kroki (cały dzień): 6808 (aktywne: 348 kcal)
+## Biometria regeneracyjna i bilans dnia (Czwartek, 2026-12-10):
+- HRV (miniona noc przed treningiem): 56 ms (Średnia 7-dniowa: 54 ms, Norma bazowa: 44–56 ms)
+- RHR (miniona noc przed treningiem): 51 bpm (Średnia 7-dniowa: 53 bpm, odchylenie: -2 bpm)
+- Sen (miniona noc przed treningiem): 90/100 (Czas: 7h 35m, Głęboki: 1h 59m, REM: 1h 17m)
+- Średni stres snu: 11
+- Poranne Body Battery (bufor startowy): 100/100
+- Body Battery pod koniec dnia: 19/100
+- Całodzienny stres: 40/100
+- Kroki (cały dzień): 9733 (aktywne: 1055 kcal)
 
-## Ocena trenera i adaptacja na dzień Czwartek, 2026-12-10:
-## 1. AUDYT DNIA REGENERACYJNEGO (REST DAY): Środa, 2026-12-09
+## Zarejestrowane aktywności:
+### Trening pływania 1 [Start: 14:31]: Pool Swim
+- Dystans: 0.91 km | Czas: 32.3 min
+- Tętno: Średnie 136 bpm | Max 159 bpm
+- Training Effect: Aerobowy 2.4/5.0 (RECOVERY) | Beztlenowy 1.1/5.0
 
-| Wskaźnik | Wartość | Zakres optymalny | Status |
-|:---|:---:|:---:|:---:|
-| Kroki (NEAT) | 6808 (aktywne: 348 kcal) | 6 000 – 10 000 | W normie |
-| Stres dzienny | 25/100 | < 25 | W normie |
-| Bilans Body Battery | 88/100 -> 51/100 | Δ < 35 pkt | Umiarkowany (Δ 37 pkt) |
-| Nocne HRV / RHR | 54 ms / 55 bpm | [44–56 ms] / 53 bpm | W normie |
+## Ocena trenera i adaptacja na dzień Piątek, 2026-12-11:
+## 1. AUDYT JEDNOSTKI PŁYWACKIEJ (CROSS-TRAINING): Czwartek, 2026-12-10
 
-* **Typ dnia:** Pełna regeneracja / Rest Day (niezrealizowany trening progowy)
-* **Mocne strony odnowy:**
-Wysoka jakość snu (SleepScore 82, 2h 4m snu głębokiego) i nocne HRV na poziomie 54 ms (górny pułap bazy) zapewniły efektywną odnowę układu nerwowego.
-Niski poziom stresu dziennego (25/100) pozwolił na utrzymanie zasobów homeostatycznych organizmu bez nadmiernego drenażu współczulnego.
-* **Błędy i zakłócenia:**
-Niezrealizowanie zaplanowanej jednostki progowej (Threshold 3 x 1.0 km) bez informacji w notatce zawodnika.
-Nie nadrabiaj pominiętego biegu w kolejnych dniach; próba upchnięcia akcentu progowego przed piątkowym VO2max doprowadziłaby do przeciążenia układu ruchu.
-* **Kontekst fizjologiczny:**
-Brak bodźca biegowego skutkuje kompletną resyntezą glikogenu oraz brakiem powysiłkowego stanu zapalnego.
-Układ autonomiczny znajduje się w stanie zrównoważonym z wyraźną gotowością do pracy siłowej i pobudzenia nerwowo-mięśniowego.
-* **Podsumowanie i gotowość na jutro:**
-Dzień zapewnił pełną pasywną odnowę biologiczną, choć kosztem braku zaplanowanego bodźca progowego.
-Poziom energii i stan tkanek gwarantują optymalną gotowość do realizacji czwartkowej jednostki siłowej.
+| Parametr | Wartość | Uwagi motoryczne |
+|:---|:---:|:---|
+| Dystans łączny [m] | 910 m | Objętość regeneracyjna o niskiej kumulacji zmęczenia |
+| Czas trwania | 32:18 | Bezpieczny czas pracy w odciążeniu grawitacyjnym |
+| Średnie tempo [/100m] | 3:33 min/100m | Rekreacyjno-tlenowy rytm pływacki |
+| Średnie HR [bpm] | 136 bpm (max 159 bpm) | Przelicznik: basenowe 136 bpm odpowiada biegowemu ~146–151 bpm (dół strefy Z2) |
+| Średni wskaźnik SWOLF | Brak danych telemetrycznych | Brak rejestracji parametru w przesłanym logu |
 
-## 2. STAN ZASOBÓW I BILANS HOMEOSTAZY
+* **Typ sesji:** Aktywna regeneracja tlenowa i drenaż aparatu ruchu
+* **Mocne strony:**
+Całkowite odciążenie układu kostno-stawowego i ścięgien po środowym akcencie progowym przed jutrzejszym VO2max.
+Utrzymanie reżimu tlenowego (Aerobic TE 2.4) bez generowania mikrouszkodzeń mięśniowych w fazie ekscentrycznej.
+* **Błędy i kolizje:**
+Niezgłoszona zamiana jednostki z planu (zastąpienie zaplanowanego FBW B pływaniem); choć w fazie deloadu bezpieczna dla nóg, pomija bodziec adaptacji nerwowo-mięśniowej.
+Piki tętna do 159 bpm (ekwiwalent >170 bpm na lądzie), wskazujące na chwilowe, niepotrzebne zrywy tempowe lub błędy oddechowe w wodzie.
+* **Wpływ na bieg i układ ruchu:**
+Ciśnienie hydrostatyczne wody przyspieszyło drenaż limfatyczny podudzi, a brak fazy ekscentrycznej uchronił mięśnie kulszowo-goleniowe i łydki przed mikrourazami. Należy jedynie zwrócić uwagę na potencjalne napięcie w zginaczach bioder przy pracy nóg do kraula przed jutrzejszym biegiem na wysokiej prędkości.
+* **Podsumowanie i wnioski:**
+Sesja basenowa spełniła rolę aktywnej regeneracji naczyniowej, skutecznie oszczędzając układ ruchu w tygodniu odciążeniowym. Zmiana siłowni na basen dała świeżość mięśniową, która sprzyja jutrzejszej pracy na prędkościach Z5.
 
-- **Stan układu ruchu**: Brak mikrourazów i napięć przeciążeniowych po dwóch dniach bez biegania; struktury powięziowe i ścięgna wykazują pełną świeżość.
-- **Równowaga autonomiczna (ANS)**: Prawidłowa modulacja przywspółczulna przy stabilnym HRV (54 ms) i braku skoków RHR wskazuje na wypoczęty układ nerwowy.
+## 2. STAN ZASOBÓW I KOSZT UKŁADU KRĄŻENIA
+
+- **Drenaż tlenowy i glikogenowy**: Trening wygenerował minimalny koszt glikogenowy (Aerobic TE 2.4, Anaerobic 1.1), mieszcząc się w fizjologicznym ekwiwalencie Z1/Z2 po przeliczeniu bradykardii wodnej. Spadek Body Battery do 19/100 wynika ze skumulowanego dnia i kroków, jednak baza autonomiczna z nocy (HRV 56 ms, RHR 51 bpm) jest w pełni stabilna.
+- **Status układu ruchu**: Brak obciążeń osiowych i uderzeniowych pozwolił na pełną regenerację powięzi podeszwowych, ścięgien Achillesa oraz mięśni czworogłowych przed obciążeniem VO2max.
 
 ## 3. PROTOKÓŁ REGENERACJI (WIECZÓR I NOC)
-- **Odżywianie i nawodnienie**: Utrzymaj standardową podaż węglowodanów złożonych oraz białka (~1.6-1.8 g/kg) i wypij 400-500 ml wody z elektrolitami przed snem.
+- **Odżywianie i nawodnienie**: Uzupełnij węglowodany złożone w kolacji pod kątem zapasów glikogenu na jutrzejszy akcent 3x800m oraz wypij min. 500 ml wody z elektrolitami po wyjściu z basenu.
 - **Mobilność i regeneracja tkankowa**:
-  - Dodać / Wydłużyć: Runner's Lunge Twist (mobilność torebki stawowej biodra) oraz Soleus Wall Stretch (przygotowanie aparatu skokowego pod jutrzejszy trening siłowy).
-  - Pominąć / Skrócić: Głębokie, agresywne rolowanie powięziowe (SMR) – tkanki nie wykazują uszkodzeń, wystarczy lekki drenaż i praca zakresowa.
-- **Wyciszenie i higiena snu**: Ogranicz ekspozycję na światło niebieskie na 45 minut przed snem i utrzymaj temperaturę w sypialni na poziomie 18-19°C.
+  - Dodać / Wydłużyć: *Couch Stretch* (rozciąganie zginaczy bioder spiętych pracą nóg w wodzie) oraz *Wall Dog* (otwarcie mięśni najszerszych i klatki piersiowej po pływaniu).
+  - Pominąć / Skrócić: *Rolowanie powięziowe (SMR)* dolnych partii – tkanki są zresetowane, zbędne jest generowanie mechanicznego stresu dociskowego przed akcentem.
+- **Wyciszenie i higiena snu**: Wykonaj 1 minutę *Child's Pose* z głębokim oddechem torem przeponowym, aby obniżyć DayStress (40/100) i wejść w fazę snu głębokiego przed godziną 23:00.
 
-## 4. OCENA GOTOWOŚCI I DECYZJA NA DZIEŃ: Czwartek, 2026-12-10
+## 4. OCENA GOTOWOŚCI I DECYZJA NA DZIEŃ: Piątek, 2026-12-11
 
-* **Decyzja wykonawcza (Czwartek, 2026-12-10):** Realizacja planu: Siłownia: FBW B (Cardio 15 min w Z1 na eliptyku + Trap bar deadlift 3x5x70 kg, Single Arm Landmine Press, Cable Row, Swiss Ball Curl, Seated Calf Raise, Core) | Cel: Neural Priming z bezwzględnym zachowaniem buforu RIR 2-3 i kontrolą ekscentryki w celu ochrony nóg przed piątkowym akcentem VO2max.
-* **Uzasadnienie fizjologiczne:** Pełna regeneracja po braku środowego biegu zapewnia doskonałą gotowość układu nerwowego do pracy z ciężarem bez ryzyka przemęczenia. Ścisłe trzymanie się założeń RIR zapobiegnie powstawaniu DOMS i zabezpieczy piątkowy kluczowy trening biegowy.
+* **Decyzja wykonawcza (Piątek, 2026-12-11):** Realizacja planu: Bieg: VO2max | Rozgrzewka: 2.0 km w Z1 (tempo 6:00 min/km, HR 138 bpm) + 3 dynamiczne przebieżki 60 m | Część główna: 3 x 800 m w tempie 3:42–3:45 min/km (Z5, HR >181 bpm), przerwa 2:30 min w truchcie/marszu | Schłodzenie: 1.2 km w Z1 (tempo 6:10 min/km) | Cel: Agresywna praca na sztywności stopy i kontrola tempa na pierwszym okrążeniu każdego powtórzenia (unikaj przestrzeliwania poniżej 3:40 min/km).
+* **Uzasadnienie fizjologiczne:** Środowisko wodne w czwartek zabezpieczyło włókna szybkokurczliwe przed mikrourazami, a wskaźniki zmienności rytmu zatokowego (HRV na górnej granicy bazy) potwierdzają pełną gotowość układu nerwowego do realizacji wysokiej intensywności beztlenowo-tlenowej. Trzy powtórzenia w fazie deloadu pozwolą podtrzymać pułap tlenowy bez ryzyka przeciążenia aparatu ruchu.
