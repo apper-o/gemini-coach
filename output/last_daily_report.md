@@ -1,63 +1,61 @@
-# AUDYT DZIENNY: 2026-12-10 (Czwartek, 2026-12-10)
-- Typ dnia: PŁYWANIE
-- Bieg: NIE (0.00 km, sesje: 0)
-- Typ treningu biegowego: Brak biegu
-- Struktura biegu: Brak
+# AUDYT DZIENNY: 2026-12-11 (Piątek, 2026-12-11)
+- Typ dnia: BIEG
+- Bieg: TAK (0.00 km, sesje: 1)
+- Typ treningu biegowego: VO2max (akcent interwałowy)
+- Struktura biegu: Rozgrzewka: Brak | Główna seria: 0.00 km (VO2max (akcent interwałowy)) | Schłodzenie: Brak
 - Siłownia: NIE
 - Partie mięśniowe (siłownia): BRAK
 
-## Biometria regeneracyjna i bilans dnia (Czwartek, 2026-12-10):
-- HRV (miniona noc przed treningiem): 56 ms (Średnia 7-dniowa: 54 ms, Norma bazowa: 44–56 ms)
-- RHR (miniona noc przed treningiem): 51 bpm (Średnia 7-dniowa: 53 bpm, odchylenie: -2 bpm)
-- Sen (miniona noc przed treningiem): 90/100 (Czas: 7h 35m, Głęboki: 1h 59m, REM: 1h 17m)
-- Średni stres snu: 11
-- Poranne Body Battery (bufor startowy): 100/100
-- Body Battery pod koniec dnia: 19/100
-- Całodzienny stres: 40/100
-- Kroki (cały dzień): 9733 (aktywne: 1055 kcal)
+## Biometria regeneracyjna i bilans dnia (Piątek, 2026-12-11):
+- HRV (miniona noc przed treningiem): 53 ms (Średnia 7-dniowa: 54 ms, Norma bazowa: 44–56 ms)
+- RHR (miniona noc przed treningiem): 54 bpm (Średnia 7-dniowa: 53 bpm, odchylenie: +1 bpm)
+- Sen (miniona noc przed treningiem): 86/100 (Czas: 7h 35m, Głęboki: 1h 53m, REM: 1h 50m)
+- Średni stres snu: 19
+- Poranne Body Battery (bufor startowy): 83/100
+- Body Battery pod koniec dnia: 27/100
+- Całodzienny stres: 35/100
+- Kroki (cały dzień): 11318 (aktywne: 805 kcal)
 
 ## Zarejestrowane aktywności:
-### Trening pływania 1 [Start: 14:31]: Pool Swim
-- Dystans: 0.91 km | Czas: 32.3 min
-- Tętno: Średnie 136 bpm | Max 159 bpm
-- Training Effect: Aerobowy 2.4/5.0 (RECOVERY) | Beztlenowy 1.1/5.0
+### Jednostka 1 [Start: 17:31]: Treadmill Running
+- Warunki pogodowe: Temperatura (czujnik zegarka): 29.0°C (min: 29.0°C, max: 29.0°C)
+- Dystans: Brak danych | Czas: 0.0 min | Średnie tempo: Brak danych
+- Tętno: Średnie 64 bpm | Max 64 bpm
+- Training Effect: Aerobowy 0.0/5.0 (UNKNOWN) | Beztlenowy 0.0/5.0
+- Biomechanika: Średnia kadencja 0 spm, Krok Brak danych, Kontakt z podłożem Brak danych, Odchylenie pionowe Brak danych
 
-## Ocena trenera i adaptacja na dzień Piątek, 2026-12-11:
-## 1. AUDYT JEDNOSTKI PŁYWACKIEJ (CROSS-TRAINING): Czwartek, 2026-12-10
+#### Splity:
+| Km | Dystans [km] | Czas | Tempo [/km] | GAP [/km] | HR śr/max [bpm] | Kadencja [spm] | Krok [m] | GCT [ms] | VO [cm] | Moc [W] | Wznios/Spadek [m] |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 1 | 0.00 | 0:00 | - | - | 64/64 | - | - | - | - | 0 | +0/-0 |
 
-| Parametr | Wartość | Uwagi motoryczne |
-|:---|:---:|:---|
-| Dystans łączny [m] | 910 m | Objętość regeneracyjna o niskiej kumulacji zmęczenia |
-| Czas trwania | 32:18 | Bezpieczny czas pracy w odciążeniu grawitacyjnym |
-| Średnie tempo [/100m] | 3:33 min/100m | Rekreacyjno-tlenowy rytm pływacki |
-| Średnie HR [bpm] | 136 bpm (max 159 bpm) | Przelicznik: basenowe 136 bpm odpowiada biegowemu ~146–151 bpm (dół strefy Z2) |
-| Średni wskaźnik SWOLF | Brak danych telemetrycznych | Brak rejestracji parametru w przesłanym logu |
+## Ocena trenera i adaptacja na dzień Sobota, 2026-12-12:
+## 1. AUDYT JEDNOSTKI BIEGOWEJ: Piątek, 2026-12-11
 
-* **Typ sesji:** Aktywna regeneracja tlenowa i drenaż aparatu ruchu
-* **Mocne strony:**
-Całkowite odciążenie układu kostno-stawowego i ścięgien po środowym akcencie progowym przed jutrzejszym VO2max.
-Utrzymanie reżimu tlenowego (Aerobic TE 2.4) bez generowania mikrouszkodzeń mięśniowych w fazie ekscentrycznej.
-* **Błędy i kolizje:**
-Niezgłoszona zamiana jednostki z planu (zastąpienie zaplanowanego FBW B pływaniem); choć w fazie deloadu bezpieczna dla nóg, pomija bodziec adaptacji nerwowo-mięśniowej.
-Piki tętna do 159 bpm (ekwiwalent >170 bpm na lądzie), wskazujące na chwilowe, niepotrzebne zrywy tempowe lub błędy oddechowe w wodzie.
-* **Wpływ na bieg i układ ruchu:**
-Ciśnienie hydrostatyczne wody przyspieszyło drenaż limfatyczny podudzi, a brak fazy ekscentrycznej uchronił mięśnie kulszowo-goleniowe i łydki przed mikrourazami. Należy jedynie zwrócić uwagę na potencjalne napięcie w zginaczach bioder przy pracy nóg do kraula przed jutrzejszym biegiem na wysokiej prędkości.
-* **Podsumowanie i wnioski:**
-Sesja basenowa spełniła rolę aktywnej regeneracji naczyniowej, skutecznie oszczędzając układ ruchu w tygodniu odciążeniowym. Zmiana siłowni na basen dała świeżość mięśniową, która sprzyja jutrzejszej pracy na prędkościach Z5.
+| Parametr | Plan | Realizacja | Odchylenie |
+|:---|:---:|:---:|:---:|
+| Dystans [km] | 5.78 | 0.00 | -5.78 (-100%) |
+| Średnie tempo [min/km] | ~5:10 | Brak danych | - |
 
-## 2. STAN ZASOBÓW I KOSZT UKŁADU KRĄŻENIA
+| Segment | Dystans [km] | Czas | Tempo [min/km] | Śr. HR [bpm] | Max / ΔHR60s [bpm] | Kadencja [spm] | Krok [m] | GCT [ms] | VR [%] |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 3 x 800 m (Z5) | 0.00 | 0:00 | - | - | - | - | - | - | - |
 
-- **Drenaż tlenowy i glikogenowy**: Trening wygenerował minimalny koszt glikogenowy (Aerobic TE 2.4, Anaerobic 1.1), mieszcząc się w fizjologicznym ekwiwalencie Z1/Z2 po przeliczeniu bradykardii wodnej. Spadek Body Battery do 19/100 wynika ze skumulowanego dnia i kroków, jednak baza autonomiczna z nocy (HRV 56 ms, RHR 51 bpm) jest w pełni stabilna.
-- **Status układu ruchu**: Brak obciążeń osiowych i uderzeniowych pozwolił na pełną regenerację powięzi podeszwowych, ścięgien Achillesa oraz mięśni czworogłowych przed obciążeniem VO2max.
+* **Typ treningu:** VO2max (akcent interwałowy)
+* **Podsumowanie i wnioski:** Trening interwałowy VO2max nie został zrealizowany – w telemetrii zarejestrowano jedynie zerowy zapis aktywności na bieżni mechanicznej bez wykonania pracy właściwej. Zaplanowany bodziec w strefie maksymalnego poboru tlenu (Z5) nie zaistniał, wobec czego jednostka nie wygenerowała obciążenia treningowego. W trwającej fazie deload utrata tego pojedynczego akcentu nie zaburza długofalowej adaptacji pod docelowe 800 m i nie wymaga nadrabiania w kolejnych dniach. Priorytetem pozostaje utrzymanie świeżości układu ruchu oraz realizacja zadań siłowych i tlenowych zgodnie z harmonogramem tygodnia.
+
+## 2. STAN ZASOBÓW I KOSZT METABOLICZNY
+
+- **Drenaż fizjologiczny**: Wobec braku realizacji biegu obwodowe zmęczenie mięśniowe jest zerowe, a glikogen mięśniowy pozostał nienaruszony. Koszt energetyczny dnia wynikał wyłącznie z codziennej aktywności pozatreningowej (11 318 kroków, 805 kcal aktywnych).
+- **Bilans układu nerwowego**: Nocne wskaźniki autonomiczne (HRV 53 ms przy normie 44–56 ms, RHR 54 bpm przy normie 53 bpm) świadczą o pełnej równowadze układu wegetatywnego. Umiarkowany stres dzienny (35/100) pozwolił zachować stabilność neurologiczną, mimo standardowego dziennego spadku Body Battery do poziomu 27/100.
 
 ## 3. PROTOKÓŁ REGENERACJI (WIECZÓR I NOC)
-- **Odżywianie i nawodnienie**: Uzupełnij węglowodany złożone w kolacji pod kątem zapasów glikogenu na jutrzejszy akcent 3x800m oraz wypij min. 500 ml wody z elektrolitami po wyjściu z basenu.
+- **Odżywianie i nawodnienie**: Zastosuj standardową, zbilansowaną kolację z umiarkowaną podażą węglowodanów i pełnowartościowego białka, bez konieczności nadkompensacji glikogenu. Wypij około 400–500 ml wody z elektrolitami, zapewniając optymalne środowisko nawodnienia pod sobotni trening siłowy.
 - **Mobilność i regeneracja tkankowa**:
-  - Dodać / Wydłużyć: *Couch Stretch* (rozciąganie zginaczy bioder spiętych pracą nóg w wodzie) oraz *Wall Dog* (otwarcie mięśni najszerszych i klatki piersiowej po pływaniu).
-  - Pominąć / Skrócić: *Rolowanie powięziowe (SMR)* dolnych partii – tkanki są zresetowane, zbędne jest generowanie mechanicznego stresu dociskowego przed akcentem.
-- **Wyciszenie i higiena snu**: Wykonaj 1 minutę *Child's Pose* z głębokim oddechem torem przeponowym, aby obniżyć DayStress (40/100) i wejść w fazę snu głębokiego przed godziną 23:00.
+  - Dodać / Wydłużyć: Couch Stretch (0:45/stronę) oraz Runner's Lunge Twist (0:45/stronę) w celu otwarcia taśmy przedniej i torebki stawu biodrowego przed jutrzejszymi ćwiczeniami wielostawowymi.
+  - Pominąć / Skrócić: Rolowanie powięziowe (SMR) – przy braku mikrourazów i napięć powysiłkowych głęboka praca manualna jest zbędna.
+- **Wyciszenie i higiena snu**: Wykonaj Child's Pose (1:00) z pogłębionym oddechem przeponowym, aby stymulować nerw błędny przed snem. Zadbaj o minimum 8 godzin snu w dobrze wywietrzonej sypialni, co zapewni odbudowę Body Battery powyżej 80/100.
 
-## 4. OCENA GOTOWOŚCI I DECYZJA NA DZIEŃ: Piątek, 2026-12-11
-
-* **Decyzja wykonawcza (Piątek, 2026-12-11):** Realizacja planu: Bieg: VO2max | Rozgrzewka: 2.0 km w Z1 (tempo 6:00 min/km, HR 138 bpm) + 3 dynamiczne przebieżki 60 m | Część główna: 3 x 800 m w tempie 3:42–3:45 min/km (Z5, HR >181 bpm), przerwa 2:30 min w truchcie/marszu | Schłodzenie: 1.2 km w Z1 (tempo 6:10 min/km) | Cel: Agresywna praca na sztywności stopy i kontrola tempa na pierwszym okrążeniu każdego powtórzenia (unikaj przestrzeliwania poniżej 3:40 min/km).
-* **Uzasadnienie fizjologiczne:** Środowisko wodne w czwartek zabezpieczyło włókna szybkokurczliwe przed mikrourazami, a wskaźniki zmienności rytmu zatokowego (HRV na górnej granicy bazy) potwierdzają pełną gotowość układu nerwowego do realizacji wysokiej intensywności beztlenowo-tlenowej. Trzy powtórzenia w fazie deloadu pozwolą podtrzymać pułap tlenowy bez ryzyka przeciążenia aparatu ruchu.
+## 4. OCENA GOTOWOŚCI I DECYZJA NA DZIEŃ: Sobota, 2026-12-12
+* **Decyzja wykonawcza (Sobota, 2026-12-12):** Realizacja planu: Siłownia: FBW A (m.in. Drop jump 3x6 mc, Single Leg RDL 3x6 14 kg, Single Leg Isometric Calf Hold) + 15 minut biegu w Z1 (>6:15 min/km, HR 130–138 bpm) | Cel: Ochrona nóg (Neural Priming: RIR 2-3, kontrola fazy ekscentrycznej) bez kumulowania zmęczenia przed niedzielnym Long Runem.
+* **Uzasadnienie fizjologiczne:** Całkowita świeżość układu mięśniowo-szkieletowego po piątku pozwala na bezpieczne i jakościowe wykonanie sesji siłowej oraz pobudzenia plyometrycznego. Ścisłe trzymanie się buforu RIR 2-3 zapobiegnie uszkodzeniom strukturalnym włókien (DOMS) i zabezpieczy nogi na niedzielny bieg ciągły w Z2.
