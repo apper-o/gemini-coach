@@ -1,4 +1,4 @@
-# AUDYT DZIENNY: 2026-12-17 (Czwartek, 2026-12-17)
+# AUDYT DZIENNY: 2026-12-18 (Piątek, 2026-12-18)
 - Typ dnia: REGENERACJA
 - Bieg: NIE (0.00 km, sesje: 0)
 - Typ treningu biegowego: Brak biegu
@@ -6,51 +6,51 @@
 - Siłownia: NIE
 - Partie mięśniowe (siłownia): BRAK
 
-## Biometria regeneracyjna i bilans dnia (Czwartek, 2026-12-17):
-- HRV (miniona noc przed treningiem): 58 ms (Średnia 7-dniowa: 54 ms, Norma bazowa: 45–57 ms)
-- RHR (miniona noc przed treningiem): 51 bpm (Średnia 7-dniowa: 52 bpm, odchylenie: -1 bpm)
-- Sen (miniona noc przed treningiem): 89/100 (Czas: 7h 30m, Głęboki: 2h 4m, REM: 1h 20m)
-- Średni stres snu: 12
-- Poranne Body Battery (bufor startowy): 96/100
-- Body Battery pod koniec dnia: 42/100
-- Całodzienny stres: 25/100
-- Kroki (cały dzień): 14807 (aktywne: 674 kcal)
+## Biometria regeneracyjna i bilans dnia (Piątek, 2026-12-18):
+- HRV (miniona noc przed treningiem): 67 ms (Średnia 7-dniowa: 56 ms, Norma bazowa: 45–57 ms)
+- RHR (miniona noc przed treningiem): 43 bpm (Średnia 7-dniowa: 50 bpm, odchylenie: -7 bpm)
+- Sen (miniona noc przed treningiem): 77/100 (Czas: 6h 1m, Głęboki: 1h 23m, REM: 0h 49m)
+- Średni stres snu: 8
+- Poranne Body Battery (bufor startowy): 100/100
+- Body Battery pod koniec dnia: 26/100
+- Całodzienny stres: 31/100
+- Kroki (cały dzień): 11483 (aktywne: 535 kcal)
 
-## Ocena trenera i adaptacja na dzień Piątek, 2026-12-18:
-## 1. AUDYT DNIA REGENERACYJNEGO (REST DAY): Czwartek, 2026-12-17
+## Ocena trenera i adaptacja na dzień Sobota, 2026-12-19:
+## 1. AUDYT DNIA REGENERACYJNEGO (REST DAY): Piątek, 2026-12-18
 
 | Wskaźnik | Wartość | Zakres optymalny | Status |
 |:---|:---:|:---:|:---:|
-| Kroki (NEAT) | 14807 (aktywne: 674 kcal) | 6 000 – 10 000 | Podwyższony |
-| Stres dzienny | 25/100 | < 25 | Optymalny |
-| Bilans Body Battery | 96/100 -> 42/100 | Δ < 35 pkt | Podwyższony drenaż (Δ 54 pkt) |
-| Nocne HRV / RHR | 58 ms / 51 bpm | [45–57 ms] / 52 bpm | Optymalny |
+| Kroki (NEAT) | 11483 (aktywne: 535 kcal) | 6 000 – 10 000 | W normie zawodnika |
+| Stres dzienny | 31/100 | < 25 | Lekko podwyższony |
+| Bilans Body Battery | 100/100 -> 26/100 | Δ < 35 pkt | Nadmierny drenaż (Δ 74 pkt) |
+| Nocne HRV / RHR | 67 ms / 43 bpm | [45–57 ms] / 50 bpm | Pozorne nasycenie ANS |
 
-* **Typ dnia:** Pełna regeneracja / Niezrealizowana jednostka siłowa
+* **Typ dnia:** Pełna regeneracja / Rest Day (niezarejestrowana jednostka VO2max)
 * **Mocne strony odnowy:**
-  Głęboka odbudowa autonomiczna w nocy potwierdzona wysokim Sleep Score (89/100, ponad 2h snu głębokiego) oraz HRV na poziomie 58 ms przy stabilnym RHR 51 bpm.
-  Niski poziom dziennego stresu fizjologicznego (25/100), co przy braku obciążenia treningowego sprzyjało wyciszeniu układu współczulnego.
+  - Maksymalne naładowanie poranne (BB 100/100) przy wzorowo niskim poziomie stresu nocnego (SleepStress 8).
+  - Dobra struktura fazy głębokiej snu (1h 23m), sprzyjająca odnowie komórkowej i wyrzutowi hormonu wzrostu.
 * **Błędy i zakłócenia:**
-  Wysoka aktywność spontaniczna (14 807 kroków, 674 kcal) wywołała spory drenaż energii (spadek Body Battery o 54 pkt), co częściowo skonsumowało rezerwy glikogenu przed kluczowym akcentem.
-  Korekta: Ogranicz jutrzejszą krzątaninę w ciągu dnia przed treningiem do niezbędnego minimum, aby zachować świeżość obwodową nóg.
+  - Skrócony czas snu (6h 01m); niedobór ilościowy snu ogranicza pełną resyntezę neuroprzekaźników; wydłuż czas w łóżku do minimum 7,5–8 godzin.
+  - Wysoki drenaż dzienny (spadek BB o 74 pkt przy braku treningu biegowego); nadmierny koszt pozasportowy i NEAT; zaplanuj przerwy na świadome wyciszenie w ciągu dnia.
 * **Kontekst fizjologiczny:**
-  Ominięcie sesji siłowej FBW B całkowicie odciążyło taśmę tylną (kulszowo-goleniowe, pośladki, łydki), eliminując mikrourazy mechaniczne i zmęczenie układu nerwowego przed trudnym biegiem VO2max.
-  Wskaźniki ANS sygnalizują pełną homeostazę i gotowość do pracy w strefie beztlenowej.
+  - Wskaźniki nocne (skok HRV o 10 ms powyżej górnej bazy przy jednoczesnym RHR niższym o 7 bpm od normy) wskazują na pozorne nasycenie przywspółczulne – autonomiczną reakcję obronną na skumulowane obciążenia mezocyklu.
+  - Brak wykonania wymagającego akcentu VO2max zabezpieczył układ sercowo-naczyniowy i zapobiegł wejściu w głębokie przeciążenie w fazie deloadu.
 * **Podsumowanie i gotowość na jutro:**
-  Dzień bez treningu zrekompensował deficyty energetyczne, a układ mięśniowy zyskał pełną świeżość dzięki braku obciążeń na siłowni. Zawodnik dysponuje pełnym potencjałem do wykonania wymagającego akcentu VO2max.
+  - Nieplanowany dzień wolny pozwolił na ochronę układu ruchu, aczkolwiek znaczny drenaż dzienny obniżył rezerwy energetyczne na wieczór. Do jutrzejszego treningu siłowego przystąpisz z wypoczętymi obwodowo mięśniami, lecz z koniecznością kontroli obciążenia układu nerwowego.
 
 ## 2. STAN ZASOBÓW I BILANS HOMEOSTAZY
 
-- **Stan układu ruchu**: Brak bodźca siłowego uchronił aparat ruchu przed DOMS-ami i napięciem ekscentrycznym, co gwarantuje wysoką elastyczność i sztywność ścięgien potrzebną do szybkiego biegu.
-- **Równowaga autonomiczna (ANS)**: Dominacja układu przywspółczulnego i wysokie zasoby początkowe (BB 96) zapewniły pełne wyciszenie osi stresu przed jutrzejszą sesją tempową.
+- **Stan układu ruchu**: Pełna ochrona aparatu więzadłowo-ścięgnistego i brak mikrourazów uderzeniowych po ominięciu sesji na wysokich prędkościach. Mięśnie nóg zachowują świeżość pod kątem ćwiczeń siłowych i dynamicznych.
+- **Równowaga autonomiczna (ANS)**: Obserwowane w nocy pozorne nasycenie przywspółczulne w połączeniu z niskim stanem końcowym Body Battery (26/100) wskazuje na labilność układu nerwowego. Wymagana jest priorytetyzacja wyciszenia współczulnego przed snem.
 
 ## 3. PROTOKÓŁ REGENERACJI (WIECZÓR I NOC)
-- **Odżywianie i nawodnienie**: Skup się na kolacji bogatej w węglowodany złożone (ok. 2-2.5 g/kg m.c.), aby uzupełnić glikogen po 14 tys. kroków, oraz wypij 500 ml wody z elektrolitami.
+- **Odżywianie i nawodnienie**: Spożyj lekkostrawną kolację z węglowodanami złożonymi i porcją magnezu, aby ustabilizować poziom glikogenu przed sobotnią siłownią. Uzupełnij płyny (ok. 400–500 ml wody z elektrolitami) w celu optymalizacji nawodnienia powięzi.
 - **Mobilność i regeneracja tkankowa**:
-  - Dodać / Wydłużyć: Runner's Lunge Twist oraz Couch Stretch (do 1:00 na stronę) w celu otwarcia zginaczy bioder pod długi krok biegowy.
-  - Pominąć / Skrócić: Rolowanie powięziowe (SMR) łydek i pasma biodrowo-piszczelowego – unikaj rozbijania napięcia mięśniowego (tonusu) przed sesją VO2max.
-- **Wyciszenie i higiena snu**: Odstawienie niebieskiego światła na 45 minut przed snem i minimum 8 godzin w łóżku, by powtórzyć doskonały profil snu głębokiego z poprzedniej nocy.
+  - Dodać / Wydłużyć: Couch Stretch oraz Runner's Lunge Twist (po 45–60 s na stronę, by otworzyć zginacze bioder i taśmę przednią po całym dniu aktywności).
+  - Pominąć / Skrócić: Intensywne rolowanie powięziowe (SMR) – zastąp je delikatnym drenażem, by nie dostarczać dodatkowych bodźców nocyceptywnych układowi nerwowemu.
+- **Wyciszenie i higiena snu**: Zastosuj 10 minut pozycji dekompresyjnej Child's Pose z wydłużonym wydechem (rytm 4-7-8) i bezwzględnie wygaś ekrany na 60 minut przed snem.
 
-## 4. OCENA GOTOWOŚCI I DECYZJA NA DZIEŃ: Piątek, 2026-12-18
-* **Decyzja wykonawcza (Piątek, 2026-12-18):** Realizacja planu: Rozgrzewka 2.0 km w Z1 + 3 x 60 m przebieżki; Część główna: 3 x 800 m w tempie 3:42-3:45 min/km (Z5, HR >181 bpm), p. 2:30 min w marszu/truchcie; Schłodzenie: 1.2 km w Z1 | Cel: Utrzymanie płynnej mechaniki, wysoka kadencja (>180 spm) i równe tempo na każdym powtórzeniu bez zrywania pierwszych 200 m.
-* **Uzasadnienie fizjologiczne:** Brak zmęczenia mięśniowego po czwartku i stabilne parametry ANS (HRV 58 ms, RHR 51 bpm) dają idealne warunki do maksymalnego poboru tlenu bez ryzyka przeciążenia narządu ruchu. Odpowiednia przerwa (2:30 min) pozwoli na resyntezę fosfagenów i pełną kontrolę kwasowości mięśniowej.
+## 4. OCENA GOTOWOŚCI I DECYZJA NA DZIEŃ: Sobota, 2026-12-19
+* **Decyzja wykonawcza (Sobota, 2026-12-19):** Realizacja planu: Siłownia: FBW A (zgodnie z rozpisanymi seriami i zachowaniem rezerwy RIR 2-3) z 15-minutowym biegiem ciągłym w Z1 na bieżni | Cel: Pobudzenie nerwowo-mięśniowe (Neural Priming) i aktywacja jednostek motorycznych bez generowania zmęczenia obwodowego przed niedzielnym Long Runem.
+* **Uzasadnienie fizjologiczne:** Świeżość aparatu ruchu wynikająca z braku piątkowego biegu pozwala na bezpieczne wykonanie pracy siłowej o charakterze dokrwiennym i plyometrycznym. Utrzymanie rygoru RIR 2-3 zapewni bodziec dla układu nerwowego bez wywoływania bolesności mięśniowej (DOMS) na niedzielny bieg ciągły.
