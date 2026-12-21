@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "coach-gemini"
 version = "0.1.0"
-description = "Autonomous running & strength coaching batch pipeline (Garmin Connect + Gemini + PostgreSQL)"
+description = "Autonomous running coaching batch pipeline (Garmin Connect + Gemini + PostgreSQL)"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [

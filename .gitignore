@@ -31,3 +31,7 @@ Thumbs.db
 *.swp
 *.swo
 *~
+
+# Inne
+REFACTOR_PLAN.md
+Checklist.md
