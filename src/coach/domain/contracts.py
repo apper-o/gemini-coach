@@ -134,8 +134,8 @@ class DailyAuditContext(BaseModel):
 
 class OverrideEvaluation(BaseModel):
     is_justified: bool
-    verdict: str = Field(..., max_length=400)
-    impact_on_mesocycle: str = Field(..., max_length=400)
+    verdict: str
+    impact_on_mesocycle: str
 
 
 class CoachingIssue(BaseModel):
@@ -147,8 +147,8 @@ class CoachingIssue(BaseModel):
 
 class EveningProtocol(BaseModel):
     nutrition_and_hydration: str
-    add_or_extend: list[str] = Field(default_factory=list, max_length=3)
-    skip_or_shorten: list[str] = Field(default_factory=list, max_length=3)
+    add_or_extend: list[str] = Field(default_factory=list)
+    skip_or_shorten: list[str] = Field(default_factory=list)
     sleep_hygiene: str
 
 
@@ -172,8 +172,8 @@ class DailyAuditOutput(BaseModel):
         "unplanned_rest",
     ]
     override_evaluation: OverrideEvaluation | None = None
-    strengths: list[str] = Field(default_factory=list, max_length=2)
-    issues: list[CoachingIssue] = Field(default_factory=list, max_length=3)
+    strengths: list[str] = Field(default_factory=list)
+    issues: list[CoachingIssue] = Field(default_factory=list)
     physiological_context: str
     summary_and_adaptation: str
     muscular_drain: str

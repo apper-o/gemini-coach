@@ -150,3 +150,26 @@ def test_simplify_json_schema_strips_grammar_heavy_bounds() -> None:
     for forbidden in ("minItems", "maxItems", "minimum", "maximum", '"format"'):
         assert forbidden not in serialized
     assert "properties" in simplified
+
+
+def test_daily_audit_output_accepts_flexible_list_and_text_lengths() -> None:
+    payload = json.loads(_valid_daily_output_json())
+    payload["strengths"] = ["Punkt 1", "Punkt 2", "Punkt 3"]
+    payload["issues"] = [
+        {
+            "category": "pacing",
+            "title": f"Issue {i}",
+            "diagnosis": "Opis",
+            "correction": "Korekta",
+        }
+        for i in range(4)
+    ]
+    payload["override_evaluation"]["verdict"] = "A" * 500
+    payload["override_evaluation"]["impact_on_mesocycle"] = "B" * 500
+    payload["evening_protocol"]["add_or_extend"] = ["Ex 1", "Ex 2", "Ex 3", "Ex 4"]
+    payload["evening_protocol"]["skip_or_shorten"] = ["Skip 1", "Skip 2", "Skip 3", "Skip 4"]
+
+    parsed = DailyAuditOutput.model_validate(payload)
+    assert len(parsed.strengths) == 3
+    assert len(parsed.issues) == 4
+    assert len(parsed.evening_protocol.add_or_extend) == 4
