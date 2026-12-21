@@ -1,0 +1,63 @@
+routines:
+  fbw_a:
+    name: "FBW A"
+    muscle_groups: "GÓRA + DÓŁ"
+    description: "Trening ogólnorozwojowy całego ciała (Zestaw A) ukierunkowany na transfer motoryczny i siłę biegową."
+    exercises:
+      - name: "Drop jump"
+        target_sets: 3
+        target_reps: "6"
+      - name: "Bulgarian Split Squat (Dumbbell)"
+        target_sets: 3
+        target_reps: "6"
+      - name: "Single Leg Romanian Deadlift (Dumbbell)"
+        target_sets: 3
+        target_reps: "8"
+      - name: "Single Leg Isometric Calf Hold"
+        target_sets: 3
+        target_reps: "4-6"
+      - name: "Bench Press (Barbell)"
+        target_sets: 3
+        target_reps: "6"
+      - name: "Pull Up (Weighted)"
+        target_sets: 3
+        target_reps: "6-8"
+      - name: "Face Pull"
+        target_sets: 3
+        target_reps: "10-12"
+      - name: "Cable Core Pallof Press"
+        target_sets: 3
+        target_reps: "10"
+      - name: "Dead Bug"
+        target_sets: 2
+        target_reps: "12-15"
+
+  fbw_b:
+    name: "FBW B"
+    muscle_groups: "GÓRA + DÓŁ"
+    description: "Trening ogólnorozwojowy całego ciała (Zestaw B) ukierunkowany na transfer motoryczny i siłę biegową."
+    exercises:
+      - name: "Deadlift (Trap bar)"
+        target_sets: 3
+        target_reps: "6"
+      - name: "Single Arm Landmine Press (Barbell)"
+        target_sets: 3
+        target_reps: "6-8"
+      - name: "Dumbbell Step Up"
+        target_sets: 3
+        target_reps: "8-10"
+      - name: "Single Arm Cable Row"
+        target_sets: 3
+        target_reps: "8-10"
+      - name: "Swiss Ball Hamstring Curl"
+        target_sets: 3
+        target_reps: "10-12"
+      - name: "Seated Calf Raise"
+        target_sets: 3
+        target_reps: "6"
+      - name: "Copenhagen Plank"
+        target_sets: 3
+        target_reps: "20-30s"
+      - name: "Ab Wheel"
+        target_sets: 3
+        target_reps: "8-10"

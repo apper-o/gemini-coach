@@ -1,0 +1,41 @@
+primary_goal:
+  target: "800m"
+  date: "2027-05-30"
+
+secondary_goal:
+  target: "400m płotki"
+  date: "2027-05-23"
+
+last_event:
+  type: "5km"
+  time: "19:51"
+  date: "2026-10-24"
+
+height_cm: 185
+weight_kg: 78.0
+lthr_bpm: 181
+
+hr_zones:
+  z1: "118-144"
+  z2: "145-161"
+  z3: "162-170"
+  z4: "171-181"
+  z5: ">181"
+
+pace_zones:
+  z1: ">6:00"
+  z2: "5:10-6:00"
+  z3: "4:30-5:10"
+  z4: "4:05-4:30"
+  z5: "<4:05"
+
+personal_records:
+  400m: "0:59 (2026-05-24)"
+  800m: "2:17 (2023-06-03)"
+  5km: "19:51 (2026-10-24)"
+  10km: "45:12 (2026-09-06)"
+  polmaraton: "1:40:55 (2025-04-06)"
+  maraton: "4:13:52 (2026-09-27)"
+
+additional_notes:
+  - "Licznik kroków dziennych około 10000 jest dla tego zawodnika normą i nie stanowi negatywnego obciążenia regeneracyjnego."

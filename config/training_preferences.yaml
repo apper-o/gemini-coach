@@ -1,0 +1,20 @@
+# Preferencje generowania 4-tygodniowego mezocyklu (`coach plan`)
+# Dozwolone fazy tygodniowe: base | build | peak | deload | taper | race
+mesocycle_phases:
+  - build
+  - build
+  - peak
+  - deload
+
+# Preferowany rozkład dni tygodnia (null = model dobiera optymalną jednostkę)
+weekday_preferences:
+  Poniedziałek: "Technika Biegowa"
+  Wtorek: "Rest day"
+  Środa: "Threshold"
+  Czwartek: "Siłownia fbw B"
+  Piątek: null
+  Sobota: "Siłownia fbw A"
+  Niedziela: "Long Run"
+
+sleep_target_hours: 7.5
+baseline_daily_steps: 10000

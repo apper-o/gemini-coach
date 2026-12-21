@@ -1,91 +1,108 @@
 name: Gemini Coach Automated Run
 
 on:
-  # Wyzwalanie punktualne z zewnętrznego serwisu (cron-job.org) oraz ręczne przez GitHub UI / API
+  # Wyzwalanie z zewnętrznego crona (cron-job.org) lub ręcznie z GitHub Mobile / UI
   workflow_dispatch:
     inputs:
       mode:
-        description: 'Wybierz tryb działania Gemini Coach'
+        description: "Tryb uruchomienia Coach Gemini"
         required: true
-        default: 'daily'
+        default: "daily"
         type: choice
         options:
           - daily
           - plan
+      start_date:
+        description: "Opcjonalna data startu dla trybu plan (YYYY-MM-DD)"
+        required: false
+        default: ""
+        type: string
+
+concurrency:
+  group: gemini-coach-run
+  cancel-in-progress: false
 
 permissions:
   contents: write
+  pull-requests: write
 
 jobs:
   run-coach:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Pobranie kodu repozytorium
+      - name: Checkout repository
         uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
 
-      - name: Konfiguracja Pythona 3.12
+      - name: Setup Python 3.12
         uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
-          cache: 'pip'
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "pyproject.toml"
 
-      - name: Cache sesji i tokenów OAuth Garmina
-        uses: actions/cache@v4
-        with:
-          path: ~/.garminconnect
-          key: garmin-tokens-${{ secrets.GARMIN_EMAIL }}-${{ hashFiles('requirements.txt') }}
-          restore-keys: |
-            garmin-tokens-${{ secrets.GARMIN_EMAIL }}-
-            garmin-tokens-
-
-      - name: Instalacja zależności
+      - name: Install coach package
         run: |
           python -m pip install --upgrade pip
-          pip install -r requirements.txt
+          pip install -e .
 
-      - name: Uruchomienie Gemini Coach
+      - name: Run Coach Gemini
         env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          TOKEN_ENCRYPTION_KEY: ${{ secrets.TOKEN_ENCRYPTION_KEY }}
+          GARMIN_TOKENS_BASE64: ${{ secrets.GARMIN_TOKENS_BASE64 }}
           GARMIN_EMAIL: ${{ secrets.GARMIN_EMAIL }}
           GARMIN_PASSWORD: ${{ secrets.GARMIN_PASSWORD }}
-          GARMIN_TOKENS_BASE64: ${{ secrets.GARMIN_TOKENS_BASE64 }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || secrets.GEMINI_MODEL || 'gemini-3.8-flash' }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || secrets.GEMINI_MODEL || 'gemini-helium' }}
+          GEMINI_THINKING_LEVEL: ${{ vars.GEMINI_THINKING_LEVEL || 'low' }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TIMEZONE: ${{ vars.TIMEZONE || 'Europe/Warsaw' }}
           TARGET_MODE: ${{ github.event.inputs.mode || 'daily' }}
+          START_DATE: ${{ github.event.inputs.start_date || '' }}
         run: |
-          echo "Uruchamianie w trybie: $TARGET_MODE"
-          python coach_gemini.py "$TARGET_MODE"
-
-      - name: Wysyłka raportu na Telegram
-        if: success()
-        run: |
-          echo "Wysyłka raportu na Telegram została zrealizowana bezpośrednio przez coach_gemini.py."
-
-      - name: Wyświetlenie raportu w podsumowaniu GitHub Actions (Step Summary)
-        if: success()
-        run: |
-          if [ "${{ github.event.inputs.mode }}" = "plan" ] && [ -f "output/weekly_plan.md" ]; then
-            cat output/weekly_plan.md >> $GITHUB_STEP_SUMMARY
-          elif [ -f "output/last_daily_report.md" ]; then
-            cat output/last_daily_report.md >> $GITHUB_STEP_SUMMARY
-          elif [ -f "output/weekly_plan.md" ]; then
-            cat output/weekly_plan.md >> $GITHUB_STEP_SUMMARY
+          if [ "$TARGET_MODE" = "plan" ]; then
+            if [ -n "$START_DATE" ]; then
+              coach plan --start-date "$START_DATE"
+            else
+              coach plan
+            fi
+          else
+            coach daily
           fi
 
-      - name: Zapis i commit wygenerowanych danych do repozytorium
-        if: success()
+      - name: Validate generated plan YAML (plan mode)
+        if: success() && github.event.inputs.mode == 'plan'
+        run: coach validate-plan --require-plan
+
+      - name: Open Pull Request with new 4-week plan (zero direct pushes to main)
+        if: success() && github.event.inputs.mode == 'plan'
+        env:
+          # Uwaga: PR otwarty przez domyślny GITHUB_TOKEN nie wyzwala automatycznie innego workflow
+          # na zdarzenie pull_request, dlatego walidacja schematu wykonała się jawnie krok wyżej.
+          # Opcjonalnie ustaw sekret PR_PAT (PAT z repo+pull-requests), aby odpalać też validate_plan.yml na PR.
+          GH_TOKEN: ${{ secrets.PR_PAT || secrets.GITHUB_TOKEN }}
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add trainings_history/ output/ input/ || true
-          if git diff --staged --quiet; then
-            echo "Brak nowych zmian do zapisania w repozytorium."
+          if [ -z "$(git status --porcelain plans/current_plan.yaml)" ]; then
+            echo "Brak zmian w plans/current_plan.yaml — pomijam tworzenie PR."
+            exit 0
+          fi
+
+          BRANCH="plan/mesocycle-$(date +%Y-%m-%d)"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add plans/current_plan.yaml
+          git commit -m "plan: nowy 4-tygodniowy mezocykl ($(date +%Y-%m-%d))"
+          git push --force-with-lease origin "$BRANCH"
+
+          if gh pr list --head "$BRANCH" --state open --json number --jq 'length' | grep -q '^0$'; then
+            gh pr create \
+              --base main \
+              --head "$BRANCH" \
+              --title "Nowy plan 4-tygodniowy ($(date +%Y-%m-%d))" \
+              --body "Automatycznie wygenerowany 4-tygodniowy plan treningowy (`plans/current_plan.yaml`). Schemat YAML/Pydantic został zweryfikowany."
           else
-            MODE="${{ github.event.inputs.mode || 'daily' }}"
-            git commit -m "Automatyczny raport Gemini Coach [$MODE] [skip ci]"
-            git push
+            echo "Zaktualizowano istniejący Pull Request dla gałęzi $BRANCH."
           fi

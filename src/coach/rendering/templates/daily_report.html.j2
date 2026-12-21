@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raport Coach Gemini — {{ ctx.audit_date.isoformat() }}</title>
+  <style>
+    :root {
+      --bg: #09090b; --card-bg: #121214; --border: #27272a; --border-subtle: #1c1c1f;
+      --text: #f4f4f5; --text-muted: #a1a1aa; --th-bg: #18181b;
+      --tr-even: #0e0e10; --tr-odd: #141416;
+      --ok: #22c55e; --warn: #f59e0b; --danger: #ef4444; --info: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.6; margin: 0; padding: 14px;
+    }
+    .container {
+      max-width: 860px; margin: 0 auto; background: var(--card-bg); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px 22px; box-shadow: 0 12px 35px rgba(0, 0, 0, 0.85);
+    }
+    h1 { font-size: 1.35rem; color: #fff; margin: 4px 0 14px; border-bottom: 2px solid #3f3f46; padding-bottom: 8px; }
+    h2 { font-size: 1.12rem; color: #f4f4f5; margin: 24px 0 10px; border-bottom: 1px solid var(--border); padding-bottom: 5px; }
+    h3 { font-size: 1.0rem; color: #e4e4e7; margin: 16px 0 6px; }
+    p { margin: 8px 0; color: var(--text); }
+    ul { margin: 8px 0; padding-left: 20px; }
+    li { margin-bottom: 6px; color: var(--text-muted); }
+    li strong, p strong { color: #fff; }
+    .badge {
+      display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 0.78rem;
+      font-weight: 600; letter-spacing: 0.02em; margin-right: 6px;
+    }
+    .badge-ok { background: rgba(34, 197, 94, 0.16); color: var(--ok); border: 1px solid rgba(34, 197, 94, 0.4); }
+    .badge-warn { background: rgba(245, 158, 11, 0.16); color: var(--warn); border: 1px solid rgba(245, 158, 11, 0.4); }
+    .badge-danger { background: rgba(239, 68, 68, 0.16); color: var(--danger); border: 1px solid rgba(239, 68, 68, 0.4); }
+    .badge-info { background: rgba(56, 189, 248, 0.16); color: var(--info); border: 1px solid rgba(56, 189, 248, 0.4); }
+    .callout {
+      background: #18181b; border: 1px solid var(--border); border-left: 4px solid var(--info);
+      border-radius: 8px; padding: 12px 14px; margin: 12px 0;
+    }
+    .callout-decision { border-left-color: var(--ok); }
+    .callout-warn { border-left-color: var(--warn); }
+    .callout-danger { border-left-color: var(--danger); }
+    .table-wrapper { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; border-radius: 8px; border: 1px solid var(--border); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.85rem; white-space: nowrap; }
+    th { background: var(--th-bg); color: #fff; padding: 9px 12px; text-align: left; border-bottom: 2px solid var(--border); }
+    td { padding: 8px 12px; border-bottom: 1px solid var(--border-subtle); color: var(--text); }
+    tr:nth-child(even) { background: var(--tr-even); }
+    tr:nth-child(odd) { background: var(--tr-odd); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>AUDYT DZIENNY: {{ ctx.day_of_week }}, {{ ctx.audit_date.isoformat() }}</h1>
+
+    <p>
+      <span class="badge badge-info">{{ audit.workout_classification }}</span>
+      <span class="badge {% if audit.adherence_status in ('on_plan', 'modified_justified') %}badge-ok{% elif audit.adherence_status in ('partial', 'unplanned_rest') %}badge-warn{% else %}badge-danger{% endif %}">
+        {{ audit.adherence_status }}
+      </span>
+    </p>
+
+    {% if ctx.plan_today and ctx.plan_today.was_modified %}
+    <div class="callout callout-warn">
+      <p><strong>Modyfikacja planu z telefonu:</strong> {{ ctx.plan_today.diff_summary }}</p>
+      {% if ctx.plan_today.user_reason %}
+      <p><strong>Uzasadnienie zawodnika:</strong> {{ ctx.plan_today.user_reason }}</p>
+      {% endif %}
+      {% if audit.override_evaluation %}
+      <p>
+        <strong>Ocena korekty ({{ "ZASADNA" if audit.override_evaluation.is_justified else "NIEZASADNA" }}):</strong>
+        {{ audit.override_evaluation.verdict }}
+      </p>
+      <p><strong>Wpływ na mezocykl:</strong> {{ audit.override_evaluation.impact_on_mesocycle }}</p>
+      {% endif %}
+    </div>
+    {% endif %}
+
+    <h2>1. Biometria i Obciążenie</h2>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr><th>HRV [ms]</th><th>RHR [bpm]</th><th>Sen</th><th>Body Battery</th><th>Stres</th><th>Kroki</th><th>7d / 28d śr. [km]</th><th>ACWR</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>{{ ctx.recovery.hrv_ms if ctx.recovery.hrv_ms is not none else "-" }}{% if ctx.recovery.hrv_baseline_range_ms %} ({{ ctx.recovery.hrv_baseline_range_ms[0]|int }}–{{ ctx.recovery.hrv_baseline_range_ms[1]|int }}){% endif %}</td>
+            <td>{{ ctx.recovery.rhr_bpm if ctx.recovery.rhr_bpm is not none else "-" }}{% if ctx.recovery.rhr_delta_vs_7d_bpm is not none %} ({{ "%+d"|format(ctx.recovery.rhr_delta_vs_7d_bpm) }}){% endif %}</td>
+            <td>{{ ctx.recovery.sleep_score if ctx.recovery.sleep_score is not none else "-" }}/100{% if ctx.recovery.sleep_duration_min %} ({{ (ctx.recovery.sleep_duration_min // 60) }}h {{ ctx.recovery.sleep_duration_min % 60 }}m){% endif %}</td>
+            <td>{{ ctx.recovery.bb_morning if ctx.recovery.bb_morning is not none else "-" }} → {{ ctx.recovery.bb_evening if ctx.recovery.bb_evening is not none else "-" }}</td>
+            <td>{{ ctx.recovery.avg_stress if ctx.recovery.avg_stress is not none else "-" }}</td>
+            <td>{{ ctx.recovery.steps if ctx.recovery.steps is not none else "-" }}</td>
+            <td>{{ ctx.rolling_load.last_7d_run_km }} / {{ ctx.rolling_load.last_28d_weekly_avg_km }}</td>
+            <td>{{ ctx.rolling_load.acwr_ratio if ctx.rolling_load.acwr_ratio is not none else "-" }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    {% if ctx.recovery.ans_flags %}
+    <p><strong>Flagi ANS:</strong> {{ ctx.recovery.ans_flags | join(", ") }}</p>
+    {% endif %}
+
+    <h2>2. Wykonane Jednostki i Audyt</h2>
+    {% if ctx.executed_activities %}
+      {% for act in ctx.executed_activities %}
+      <h3>{{ act.name }} ({{ act.sport_type }}{% if act.start_time %}, {{ act.start_time }}{% endif %})</h3>
+      <ul>
+        <li><strong>Dystans / Czas:</strong> {{ act.distance_km }} km / {{ act.duration_min }} min{% if act.avg_pace_str %} | <strong>Tempo:</strong> {{ act.avg_pace_str }}{% endif %}</li>
+        <li><strong>HR:</strong> śr. {{ act.avg_hr or "-" }} / max {{ act.max_hr or "-" }} bpm{% if act.pct_lthr %} ({{ act.pct_lthr }}% LTHR){% endif %} | <strong>TE:</strong> {{ act.aerobic_te or "-" }} / {{ act.anaerobic_te or "-" }}</li>
+        {% if act.avg_cadence_work_spm or act.avg_gct_work_ms %}
+        <li><strong>Biomechanika (praca):</strong> Kadencja {{ act.avg_cadence_work_spm or "-" }} spm | GCT {{ act.avg_gct_work_ms or "-" }} ms | VR {{ act.avg_vr_work_pct or "-" }}%{% if act.cardiac_drift_pct is not none %} | Pa:HR {{ "%+.1f"|format(act.cardiac_drift_pct) }}%{% endif %}</li>
+        {% endif %}
+        {% if act.weather_summary %}<li><strong>Pogoda:</strong> {{ act.weather_summary }}</li>{% endif %}
+        {% if act.biomech_flags %}<li><strong>Flagi:</strong> {{ act.biomech_flags | join(", ") }}</li>{% endif %}
+      </ul>
+      {% if act.work_reps %}
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr><th>Rep</th><th>Dystans [km]</th><th>Czas [s]</th><th>Tempo</th><th>HR śr/max</th><th>Kadencja</th><th>GCT [ms]</th><th>VR [%]</th></tr>
+          </thead>
+          <tbody>
+            {% for r in act.work_reps %}
+            <tr>
+              <td>{{ r.rep_index }}</td><td>{{ r.distance_km }}</td><td>{{ r.duration_sec }}</td><td>{{ r.pace_str }}</td>
+              <td>{{ r.avg_hr or "-" }}/{{ r.max_hr or "-" }}</td><td>{{ r.cadence_spm or "-" }}</td><td>{{ r.gct_ms or "-" }}</td><td>{{ r.vr_pct or "-" }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      {% endif %}
+      {% endfor %}
+    {% endif %}
+
+    {% if ctx.strength_summary %}
+    <p><strong>Trening siłowy (Hevy):</strong> {{ ctx.strength_summary }}</p>
+    {% endif %}
+    {% if ctx.user_note %}
+    <p><strong>Notatka zawodnika:</strong> {{ ctx.user_note }}</p>
+    {% endif %}
+
+    {% if audit.strengths %}
+    <h3>Mocne strony</h3>
+    <ul>{% for item in audit.strengths %}<li>{{ item }}</li>{% endfor %}</ul>
+    {% endif %}
+
+    {% if audit.issues %}
+    <h3>Błędy i korekty</h3>
+    <ul>
+      {% for issue in audit.issues %}
+      <li><strong>[{{ issue.category }}] {{ issue.title }}:</strong> {{ issue.diagnosis }} → <strong>Korekta:</strong> {{ issue.correction }}</li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+
+    <p><strong>Kontekst fizjologiczny:</strong> {{ audit.physiological_context }}</p>
+    <p><strong>Podsumowanie i adaptacja:</strong> {{ audit.summary_and_adaptation }}</p>
+
+    <h2>3. Stan Zasobów i Protokół Wieczorny</h2>
+    <ul>
+      <li><strong>Drenaż mięśniowy:</strong> {{ audit.muscular_drain }}</li>
+      <li><strong>Bilans ANS:</strong> {{ audit.ans_balance }}</li>
+      <li><strong>Odżywianie i nawodnienie:</strong> {{ audit.evening_protocol.nutrition_and_hydration }}</li>
+      {% if audit.evening_protocol.add_or_extend %}<li><strong>Dodać / wydłużyć:</strong> {{ audit.evening_protocol.add_or_extend | join(", ") }}</li>{% endif %}
+      {% if audit.evening_protocol.skip_or_shorten %}<li><strong>Pominąć / skrócić:</strong> {{ audit.evening_protocol.skip_or_shorten | join(", ") }}</li>{% endif %}
+      <li><strong>Sen i wyciszenie:</strong> {{ audit.evening_protocol.sleep_hygiene }}</li>
+    </ul>
+
+    <h2>4. Decyzja na Kolejny Dzień</h2>
+    <div class="callout {% if audit.next_day_decision.decision == 'execute_plan' %}callout-decision{% elif audit.next_day_decision.decision == 'tactical_adjust' %}callout-warn{% else %}callout-danger{% endif %}">
+      <p><strong>Decyzja:</strong> {{ audit.next_day_decision.decision | upper }}</p>
+      <p><strong>Dyrektywa:</strong> {{ audit.next_day_decision.directive }}</p>
+      <p><strong>Wskazówka (cue):</strong> {{ audit.next_day_decision.motor_or_tactical_cue }}</p>
+      <p><strong>Uzasadnienie:</strong> {{ audit.next_day_decision.physiological_rationale }}</p>
+    </div>
+  </div>
+</body>
+</html>
