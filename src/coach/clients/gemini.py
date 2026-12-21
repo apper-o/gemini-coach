@@ -24,6 +24,14 @@ logger = logging.getLogger(__name__)
 
 ThinkingLevelName = Literal["minimal", "low", "medium", "high"]
 _RETRYABLE_HTTP_CODES = frozenset({408, 429, 500, 502, 503, 504})
+_RETRYABLE_ERROR_CLASS_NAMES = frozenset(
+    {
+        "APITimeoutError",
+        "APIConnectionError",
+        "TimeoutException",
+        "TransportError",
+    }
+)
 _GRAMMAR_HEAVY_KEYS = frozenset(
     {
         "minItems",
@@ -70,11 +78,15 @@ def _get_http_status_code(exc: BaseException | None) -> int | None:
 
 
 def _is_retryable_gemini_error(exc: BaseException) -> bool:
-    """Ponawia wyłącznie błędy przejściowe (408/429/5xx/sieć/błąd JSON), nigdy 400/401/403/404."""
+    """Ponawia wyłącznie błędy przejściowe (408/429/5xx/sieć/timeout/błąd JSON), nigdy 400/401/403/404."""
     if isinstance(exc, (_InvalidModelOutputError, TimeoutError, ConnectionError, httpx.TransportError)):
         return True
     status_code = _get_http_status_code(exc)
-    return status_code in _RETRYABLE_HTTP_CODES if status_code is not None else False
+    if status_code is not None:
+        return status_code in _RETRYABLE_HTTP_CODES
+    # Interactions API (`google-genai` _gaos / httpx2) rzuca własne APITimeoutError / APIConnectionError
+    # nie dziedziczące z Pythonowego TimeoutError ani httpx.TransportError (ze status_code=None).
+    return any(cls.__name__ in _RETRYABLE_ERROR_CLASS_NAMES for cls in type(exc).__mro__)
 
 
 def _extract_retry_after_sec(exc: BaseException | None) -> float | None:
@@ -123,7 +135,7 @@ class GeminiClient:
         api_key: str,
         default_model: str = "gemini-helium",
         thinking_level: ThinkingLevelName = "low",
-        timeout_sec: float = 120.0,
+        timeout_sec: float = 180.0,
         max_attempts: int = 8,
         retry_max_wait_sec: float = 45.0,
         sdk_client: Any | None = None,

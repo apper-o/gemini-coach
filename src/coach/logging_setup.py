@@ -44,6 +44,7 @@ def configure_logging(level: str = "INFO", json_format: bool | None = None) -> N
     root.handlers.clear()
     root.setLevel(numeric_level)
     root.addHandler(handler)
-    # Wycisza nadmiarowe logi INFO z klienta httpx (ogranicza szum i ryzyko logowania URL)
+    # Wycisza nadmiarowe logi INFO z klientów httpx/httpx2 (ogranicza szum i ryzyko logowania URL)
     logging.getLogger("httpx").setLevel(logging.WARNING)
+    logging.getLogger("httpx2").setLevel(logging.WARNING)
     logging.getLogger("httpcore").setLevel(logging.WARNING)

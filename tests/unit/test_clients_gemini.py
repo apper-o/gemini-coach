@@ -99,6 +99,35 @@ def test_gemini_interactions_structured_output_success_and_token_metadata() -> N
     assert fake_interactions.last_kwargs["store"] is False
     assert fake_interactions.last_kwargs["generation_config"] == {"thinking_level": "low"}
     assert fake_interactions.last_kwargs["response_format"]["mime_type"] == "application/json"
+    assert fake_interactions.last_kwargs["timeout"] == 180.0
+
+
+def test_gemini_retries_sdk_timeout_and_connection_errors(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    monkeypatch.setattr("time.sleep", lambda _s: None)
+
+    class APITimeoutError(Exception):
+        status_code = None
+
+    class APIConnectionError(Exception):
+        status_code = None
+
+    fake_interactions = _FakeInteractions(
+        [
+            APITimeoutError("Request timed out. This is a client-side timeout."),
+            APIConnectionError("Connection error."),
+            _ok_interaction(_valid_daily_output_json()),
+        ]
+    )
+    client = GeminiClient(
+        api_key="dummy",
+        sdk_client=SimpleNamespace(interactions=fake_interactions),
+    )
+
+    res = client.generate_structured("prompt", DailyAuditOutput)
+    assert res.data.workout_classification == "Interwał VO2max 5x800m"
+    assert fake_interactions.calls == 3
 
 
 def test_gemini_retries_transient_503_and_invalid_json_then_succeeds(
