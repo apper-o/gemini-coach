@@ -250,28 +250,31 @@ def daily_cmd(
 
         with open_connection(db_url) as conn, advisory_lock(conn, "coach_daily_lock"):
             run_migrations(conn)
-            repo = CoachRepository(conn)
-            token_store = PostgresTokenStore(conn, fernet_key)
-            garmin = GarminClient(
-                token_store=token_store,
-                bootstrap_tokens_b64=settings.garmin_tokens_base64,
-                email=settings.garmin_email,
-                password=settings.garmin_password,
-            )
+            repo = CoachRepository(conn, reconnect=lambda: open_connection(db_url))
+            try:
+                token_store = PostgresTokenStore(conn, fernet_key)
+                garmin = GarminClient(
+                    token_store=token_store,
+                    bootstrap_tokens_b64=settings.garmin_tokens_base64,
+                    email=settings.garmin_email,
+                    password=settings.garmin_password,
+                )
 
-            result = run_daily(
-                audit_date=audit_date,
-                configs=configs,
-                plan_path=settings.plan_file,
-                repo=repo,
-                garmin=garmin,
-                llm=llm,
-                telegram=telegram,
-                tz=tz,
-                dry_run=dry_run,
-                no_notify=no_notify,
-                force=force,
-            )
+                result = run_daily(
+                    audit_date=audit_date,
+                    configs=configs,
+                    plan_path=settings.plan_file,
+                    repo=repo,
+                    garmin=garmin,
+                    llm=llm,
+                    telegram=telegram,
+                    tz=tz,
+                    dry_run=dry_run,
+                    no_notify=no_notify,
+                    force=force,
+                )
+            finally:
+                repo.close()
 
         if dump_prompt:
             typer.echo(result.prompt, err=True)
@@ -322,19 +325,21 @@ def plan_cmd(
 
         with open_connection(db_url) as conn, advisory_lock(conn, "coach_plan_lock"):
             run_migrations(conn)
-            repo = CoachRepository(conn)
-
-            result = run_plan(
-                ref_date=ref_date,
-                start_date=parsed_start,
-                configs=configs,
-                plan_path=settings.plan_file,
-                repo=repo,
-                llm=llm,
-                telegram=telegram,
-                dry_run=dry_run,
-                no_notify=no_notify,
-            )
+            repo = CoachRepository(conn, reconnect=lambda: open_connection(db_url))
+            try:
+                result = run_plan(
+                    ref_date=ref_date,
+                    start_date=parsed_start,
+                    configs=configs,
+                    plan_path=settings.plan_file,
+                    repo=repo,
+                    llm=llm,
+                    telegram=telegram,
+                    dry_run=dry_run,
+                    no_notify=no_notify,
+                )
+            finally:
+                repo.close()
 
         if dump_prompt:
             typer.echo(result.prompt, err=True)

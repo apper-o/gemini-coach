@@ -64,6 +64,7 @@ class _FakeConn:
 class _FakeGarminInner:
     def __init__(self, refreshed_json: str) -> None:
         self._refreshed_json = refreshed_json
+        self.skip_strategies: set[str] = set()
 
     def dump(self, token_dir: str) -> None:
         (Path(token_dir) / "garmin_tokens.json").write_text(self._refreshed_json, encoding="utf-8")
@@ -237,3 +238,27 @@ def test_garmin_client_auth_failure_raises_without_silent_empty_data(
 
     with pytest.raises(ExternalServiceError, match="GARMIN_TOKENS_BASE64"):
         client.fetch_day(dt.date(2026, 12, 19))
+
+
+def test_garmin_client_password_login_skips_plain_requests_strategies_and_saves_token() -> None:
+    conn = _FakeConn()
+    store = PostgresTokenStore(cast(DbConnection, conn), Fernet.generate_key())
+    created_sdks: list[_FakeGarminSDK] = []
+
+    def _factory(email: str | None, password: str | None) -> _FakeGarminSDK:
+        sdk = _FakeGarminSDK(email, password)
+        created_sdks.append(sdk)
+        return sdk
+
+    client = GarminClient(
+        token_store=store,
+        email="runner@example.com",
+        password="secret",
+        sdk_factory=_factory,
+    )
+    client.fetch_day(dt.date(2026, 12, 19))
+
+    assert len(created_sdks) == 1
+    assert created_sdks[0].client.skip_strategies == {"mobile+requests", "portal+requests"}
+    saved_token, _ = store.load_token()
+    assert saved_token == '{"di_token": "refreshed_tok"}'

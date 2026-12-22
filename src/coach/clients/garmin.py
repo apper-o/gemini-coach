@@ -60,6 +60,16 @@ _RETRYABLE_GARMIN_ERRORS = (
     ConnectionError,
     TimeoutError,
 )
+_PLAIN_HTTP_SSO_STRATEGIES = frozenset({"mobile+requests", "portal+requests"})
+
+
+def _garmin_has_cffi() -> bool:
+    try:
+        import garminconnect.client as gc_client
+
+        return bool(getattr(gc_client, "HAS_CFFI", False))
+    except Exception:
+        return False
 
 
 def _as_float(val: Any) -> float | None:
@@ -384,6 +394,14 @@ class GarminClient:
             )
 
         sdk = self._sdk_factory(self._email, self._password)
+        # Pomija strategie plain-HTTP (często blokowane 429 przez Cloudflare), gdy dostępne jest curl_cffi
+        client_obj = getattr(sdk, "client", None)
+        if (
+            client_obj is not None
+            and hasattr(client_obj, "skip_strategies")
+            and _garmin_has_cffi()
+        ):
+            client_obj.skip_strategies = set(_PLAIN_HTTP_SSO_STRATEGIES)
         try:
             self._call_with_retry(sdk.login, str(token_dir))
         except Exception as exc:

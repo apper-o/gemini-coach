@@ -31,10 +31,17 @@ DbConnection = psycopg.Connection[dict[str, Any]]
 
 
 def _build_connect_kwargs(database_url: str, connect_timeout: int) -> dict[str, Any]:
-    """Wymusza sslmode=require dla hostów zdalnych (np. Neon), pozostawiając localhost bez wymuszenia."""
+    """Wymusza sslmode=require dla hostów zdalnych (np. Neon) i autocommit=True pod niezależne transakcje."""
     kwargs: dict[str, Any] = {
         "connect_timeout": connect_timeout,
         "row_factory": dict_row,
+        # SELECT-y (w tym pg_advisory_lock) nie otwierają wiszącej transakcji,
+        # więc każdy blok `with conn.transaction():` kończy się prawdziwym COMMIT-em.
+        "autocommit": True,
+        "keepalives": 1,
+        "keepalives_idle": 30,
+        "keepalives_interval": 10,
+        "keepalives_count": 5,
     }
     parsed = urlparse(database_url)
     has_sslmode = "sslmode=" in (parsed.query or "").lower()
@@ -71,11 +78,12 @@ def advisory_lock(conn: DbConnection, lock_name: str = "coach_run_lock") -> Iter
     try:
         yield
     finally:
-        try:
-            with conn.cursor() as cur:
-                cur.execute("SELECT pg_advisory_unlock(hashtext(%s))", (lock_name,))
-        except psycopg.Error:
-            logger.warning("Nie udało się zwolnić advisory lock '%s' (sesja zostanie zamknięta).", lock_name)
+        if not conn.closed:
+            try:
+                with conn.cursor() as cur:
+                    cur.execute("SELECT pg_advisory_unlock(hashtext(%s))", (lock_name,))
+            except psycopg.Error:
+                logger.warning("Nie udało się zwolnić advisory lock '%s' (sesja zostanie zamknięta).", lock_name)
 
 
 def _discover_migrations(migrations_dir: Path = MIGRATIONS_DIR) -> list[tuple[int, str, str, str]]:

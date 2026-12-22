@@ -93,6 +93,23 @@ def test_token_store_postgres_roundtrip(pg_conn: DbConnection) -> None:
     assert loaded_bh == bh
 
 
+def test_token_saved_inside_advisory_lock_survives_later_error(pg_conn: DbConnection) -> None:
+    db_url = os.environ["DATABASE_URL"]
+    key = Fernet.generate_key()
+    raw_json = '{"di_token": "persisted_despite_later_error"}'
+
+    with (
+        pytest.raises(RuntimeError, match="simulated_gemini_failure"),
+        open_connection(db_url) as conn,
+        advisory_lock(conn, "test_commit_lock"),
+    ):
+        PostgresTokenStore(conn, key).save_token(raw_json)
+        raise RuntimeError("simulated_gemini_failure")
+
+    loaded, _ = PostgresTokenStore(pg_conn, key).load_token()
+    assert loaded == raw_json
+
+
 def test_daily_metrics_source_priority_and_activity_bigint(pg_conn: DbConnection) -> None:
     repo = CoachRepository(pg_conn)
     d = dt.date(2026, 12, 19)

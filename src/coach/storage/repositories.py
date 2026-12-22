@@ -2,9 +2,13 @@
 
 from __future__ import annotations
 
+import contextlib
 import datetime as dt
+import logging
+from collections.abc import Callable
 from typing import Any
 
+import psycopg
 from psycopg.types.json import Jsonb
 
 from coach.domain.strength import StrengthSessionRecord
@@ -16,12 +20,48 @@ from coach.domain.telemetry import (
 )
 from coach.storage.database import DbConnection
 
+logger = logging.getLogger(__name__)
+
 
 class CoachRepository:
     """Płaski dostęp do tabel PostgreSQL bez ciężkiego ORM."""
 
-    def __init__(self, conn: DbConnection) -> None:
+    def __init__(
+        self,
+        conn: DbConnection,
+        *,
+        reconnect: Callable[[], DbConnection] | None = None,
+    ) -> None:
         self._conn = conn
+        self._reconnect = reconnect
+        self._reconnected_conn: DbConnection | None = None
+
+    def ensure_connection(self) -> None:
+        """Wznawia zerwaną sesję PostgreSQL (np. po długim wywołaniu Gemini i uśpieniu Neon)."""
+        if self._reconnect is None:
+            return
+        try:
+            if not self._conn.closed:
+                with self._conn.cursor() as cur:
+                    cur.execute("SELECT 1")
+                return
+        except psycopg.Error as exc:
+            logger.warning("Połączenie PostgreSQL przerwane (%s) — wznawiam przed zapisem.", exc)
+        else:
+            logger.warning("Połączenie PostgreSQL zamknięte — wznawiam przed zapisem.")
+
+        with contextlib.suppress(Exception):
+            self._conn.close()
+        new_conn = self._reconnect()
+        self._conn = new_conn
+        self._reconnected_conn = new_conn
+
+    def close(self) -> None:
+        """Zamyka ewentualne połączenie wznowione wewnętrznie przez repozytorium."""
+        if self._reconnected_conn is not None:
+            with contextlib.suppress(Exception):
+                self._reconnected_conn.close()
+            self._reconnected_conn = None
 
     # ------------------------------------------------------------------
     # TELEMETRIA GARMIN (IDEMPOTENTNE UPSERTY)
@@ -345,6 +385,7 @@ class CoachRepository:
         days: list[dict[str, Any]],
     ) -> None:
         """Zapisuje nowy mezocykl i jego niemodyfikowalny baseline (poprzedni oznacza jako archived)."""
+        self.ensure_connection()
         with self._conn.transaction(), self._conn.cursor() as cur:
             cur.execute(
                 "UPDATE mesocycles SET status = 'archived' WHERE status = 'active' AND id != %s",
@@ -537,6 +578,7 @@ class CoachRepository:
         audit_payload: dict[str, Any],
         mark_telegram_sent: bool = False,
     ) -> None:
+        self.ensure_connection()
         with self._conn.transaction(), self._conn.cursor() as cur:
             cur.execute(
                 """
