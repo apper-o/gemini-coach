@@ -173,6 +173,45 @@ def test_extract_retry_after_header_from_error() -> None:
     assert _extract_retry_after_sec(_FakeStatusError(503)) is None
 
 
+def test_gemini_fails_fast_on_daily_quota_429_instead_of_sleeping_hours(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    slept: list[float] = []
+    monkeypatch.setattr("time.sleep", slept.append)
+    daily_limit_err = _FakeStatusError(
+        429,
+        "Rate limit exceeded (limit: 20 requests per day on Free Tier).",
+        headers={"Retry-After": "35663"},
+    )
+    fake_interactions = _FakeInteractions([daily_limit_err])
+    client = GeminiClient(
+        api_key="dummy",
+        max_attempts=8,
+        sdk_client=SimpleNamespace(interactions=fake_interactions),
+    )
+
+    with pytest.raises(ExternalServiceError, match="20 requests per day"):
+        client.generate_structured("prompt", DailyAuditOutput)
+    assert fake_interactions.calls == 1
+    assert slept == []
+
+
+def test_gemini_limits_invalid_schema_retries_to_preserve_quota(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    monkeypatch.setattr("time.sleep", lambda _s: None)
+    fake_interactions = _FakeInteractions([_ok_interaction("{}")])
+    client = GeminiClient(
+        api_key="dummy",
+        max_attempts=8,
+        sdk_client=SimpleNamespace(interactions=fake_interactions),
+    )
+
+    with pytest.raises(ExternalServiceError, match="nie spełnia schematu"):
+        client.generate_structured("prompt", DailyAuditOutput)
+    assert fake_interactions.calls == 2
+
+
 def test_simplify_json_schema_strips_grammar_heavy_bounds() -> None:
     simplified = _simplify_json_schema(MesocyclePlanOutput.model_json_schema())
     serialized = json.dumps(simplified)

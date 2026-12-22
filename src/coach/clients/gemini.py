@@ -24,6 +24,8 @@ logger = logging.getLogger(__name__)
 
 ThinkingLevelName = Literal["minimal", "low", "medium", "high"]
 _RETRYABLE_HTTP_CODES = frozenset({408, 429, 500, 502, 503, 504})
+_MAX_RETRY_AFTER_SEC = 120.0
+_MAX_INVALID_OUTPUT_ATTEMPTS = 2
 _RETRYABLE_ERROR_CLASS_NAMES = frozenset(
     {
         "APITimeoutError",
@@ -78,10 +80,17 @@ def _get_http_status_code(exc: BaseException | None) -> int | None:
 
 
 def _is_retryable_gemini_error(exc: BaseException) -> bool:
-    """Ponawia wyłącznie błędy przejściowe (408/429/5xx/sieć/timeout/błąd JSON), nigdy 400/401/403/404."""
+    """Ponawia wyłącznie błędy przejściowe (408/429 krótkie/5xx/sieć/timeout/błąd JSON), nigdy 4xx ani limit dzienny."""
     if isinstance(exc, (_InvalidModelOutputError, TimeoutError, ConnectionError, httpx.TransportError)):
         return True
     status_code = _get_http_status_code(exc)
+    if status_code == 429:
+        retry_after = _extract_retry_after_sec(exc)
+        is_daily_quota = (
+            (retry_after is not None and retry_after > _MAX_RETRY_AFTER_SEC)
+            or "per day" in str(exc).lower()
+        )
+        return not is_daily_quota
     if status_code is not None:
         return status_code in _RETRYABLE_HTTP_CODES
     # Interactions API (`google-genai` _gaos / httpx2) rzuca własne APITimeoutError / APIConnectionError
@@ -119,7 +128,7 @@ class _WaitWithRetryAfter:
         exc = retry_state.outcome.exception() if retry_state.outcome else None
         retry_after = _extract_retry_after_sec(exc)
         if retry_after is not None:
-            return min(max(base_wait, retry_after), max(self._max_wait, retry_after))
+            return min(max(base_wait, retry_after), max(self._max_wait, _MAX_RETRY_AFTER_SEC))
         return base_wait
 
 
@@ -180,6 +189,8 @@ class GeminiClient:
                 sleep_sec,
             )
 
+        invalid_outputs = 0
+
         @retry(
             reraise=True,
             stop=stop_after_attempt(self._max_attempts),
@@ -188,6 +199,7 @@ class GeminiClient:
             before_sleep=_log_retry,
         )
         def _invoke() -> LLMResult[T]:
+            nonlocal invalid_outputs
             interaction = self._client.interactions.create(
                 model=target_model,
                 input=prompt,
@@ -198,15 +210,19 @@ class GeminiClient:
             )
             raw_text = getattr(interaction, "output_text", None)
             if not isinstance(raw_text, str) or not raw_text.strip():
-                raise _InvalidModelOutputError(
-                    f"Model {target_model} zwrócił pustą odpowiedź (status={getattr(interaction, 'status', None)})."
-                )
+                msg = f"Model {target_model} zwrócił pustą odpowiedź (status={getattr(interaction, 'status', None)})."
+                invalid_outputs += 1
+                if invalid_outputs >= _MAX_INVALID_OUTPUT_ATTEMPTS:
+                    raise ExternalServiceError(f"Wywołanie Gemini ({target_model}) nie powiodło się: {msg}")
+                raise _InvalidModelOutputError(msg)
             try:
                 parsed = response_schema.model_validate_json(raw_text)
             except ValidationError as exc:
-                raise _InvalidModelOutputError(
-                    f"Odpowiedź {target_model} nie spełnia schematu {response_schema.__name__}: {exc}"
-                ) from exc
+                msg = f"Odpowiedź {target_model} nie spełnia schematu {response_schema.__name__}: {exc}"
+                invalid_outputs += 1
+                if invalid_outputs >= _MAX_INVALID_OUTPUT_ATTEMPTS:
+                    raise ExternalServiceError(f"Wywołanie Gemini ({target_model}) nie powiodło się: {msg}") from exc
+                raise _InvalidModelOutputError(msg) from exc
 
             usage = getattr(interaction, "usage", None)
             prompt_tokens = getattr(usage, "total_input_tokens", None) if usage else None
@@ -230,6 +246,8 @@ class GeminiClient:
 
         try:
             return _invoke()
+        except ExternalServiceError:
+            raise
         except Exception as exc:
             raise ExternalServiceError(
                 f"Wywołanie Gemini ({target_model}) nie powiodło się: {exc}"
