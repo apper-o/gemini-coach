@@ -51,7 +51,7 @@ days:
   phase: build
   type: double
   title: Akcent 1 - Threshold LT2 + siłownia A
-  target: Rano 2 km rozgrz. + 3x6 min (4:10-4:20, Z4) p.90s trucht + 1.2 km schł.; wieczorem siłownia A - Przysiad 3x5x77.5kg, Bulgarian Split Squat 3x6x36kg, Seated Calf Raise 3x8x55kg, Ab Wheel 3x8
+  target: Rano 2 km rozgrz. + 3x6 min (4:10-4:20, Z4) p.90s trucht + 1.2 km schł.; wieczorem siłownia A - Pogo 3x15, Bulgarian Split Squat 3x6x44kg, RDL 1-leg 2x6x20kg, Bench Press 2x5x77.5kg, Pull Up 2x4x12kg, Calf Hold 2x30s x12kg, Pallof Press 2x8x25kg
   distance_km: 8.0
   zone: Z4
   notes: HR do 178 bpm, na śliskim biegnij na tętno. Siłownia RIR 2-3, przerwy 2-3 min
@@ -89,7 +89,7 @@ days:
   phase: build
   type: double
   title: Akcent 2 - Płotki, rytm i 150m + siłownia B
-  target: Rano 2 km rozgrz. + 15 min techniki płotków 84 cm + 4x80m rytm kroków p.2' + 5x150m w 22-23s p.3' + 1.5 km schł.; wieczorem siłownia B - Martwy ciąg 3x5x77.5kg, Bench Press 3x6x75kg, Pull Up 3x6x10kg, Swiss Ball Curl 3x8
+  target: Rano 2 km rozgrz. + 15 min techniki płotków 84 cm + 4x80m rytm kroków p.2' + 5x150m w 22-23s p.3' + 1.5 km schł.; wieczorem siłownia B - Skok na skrzynię 3x3, Trap bar DL 3x5x82.5kg, Nordic Curl 2x6, Unoszenie kolana z linką 2x8 na nogę, Copenhagen Plank 2x30s, Seated Calf Raise 2x8x60kg, Cable Row 2x6x50kg, Ab Wheel 2x9
   distance_km: 5.0
   zone: Z5
   notes: Policz kroki na 35 m (cel 15-17). Płotki po równo z obu nóg, pomiń na mokrym lub oblodzonym torze
@@ -119,7 +119,7 @@ days:
   phase: build
   type: double
   title: Akcent 1 - Threshold LT2 + siłownia A
-  target: Rano 2 km rozgrz. + 4x6 min (4:10-4:20, Z4) p.90s trucht + 1.2 km schł.; wieczorem siłownia A - Przysiad 3x5x80kg, Bulgarian Split Squat 3x6x36kg, Seated Calf Raise 3x8x55kg, Ab Wheel 3x8
+  target: Rano 2 km rozgrz. + 4x6 min (4:10-4:20, Z4) p.90s trucht + 1.2 km schł.; wieczorem siłownia A - Pogo 3x15, Bulgarian Split Squat 3x6x44kg, RDL 1-leg 2x6x20kg, Bench Press 2x5x77.5kg, Pull Up 2x4x12kg, Calf Hold 2x30s x12kg, Pallof Press 2x8x25kg
   distance_km: 9.5
   zone: Z4
   notes: Jedno powtórzenie więcej niż w tygodniu 1, to samo tempo. HR do 178 bpm
@@ -157,7 +157,7 @@ days:
   phase: build
   type: double
   title: Akcent 2 - Test 200m i płotki + siłownia B
-  target: Rano 2 km rozgrz. + 4x60m narastająco + test 1x200m p.8' + 15 min techniki płotków 84 cm + 4x150m w 22-23s p.3' + 1.5 km schł.; wieczorem siłownia B - Martwy ciąg 3x5x80kg, Bench Press 3x6x75kg, Pull Up 3x6x10kg, Swiss Ball Curl 3x8
+  target: Rano 2 km rozgrz. + 4x60m narastająco + test 1x200m p.8' + 15 min techniki płotków 84 cm + 4x150m w 22-23s p.3' + 1.5 km schł.; wieczorem siłownia B - Skok na skrzynię 3x3, Trap bar DL 3x5x85kg, Nordic Curl 2x6, Unoszenie kolana z linką 2x8 na nogę, Copenhagen Plank 2x30s, Seated Calf Raise 2x8x60kg, Cable Row 2x6x50kg, Ab Wheel 2x9
   distance_km: 5.0
   zone: Z5
   notes: Test tylko na suchym torze i bez bólu mięśni. W przeciwnym razie 5x150m w 22-23s zamiast testu
@@ -197,7 +197,7 @@ days:
   phase: build
   type: double
   title: Akcent 1 - Threshold LT2 (długie odcinki) + siłownia A
-  target: Rano 2 km rozgrz. + 3x2000m (4:10-4:20, Z4) p.2' trucht + 1 km schł.; wieczorem siłownia A - Przysiad 3x5x82.5kg, Bulgarian Split Squat 3x6x36kg, Seated Calf Raise 3x8x55kg, Ab Wheel 3x8
+  target: Rano 2 km rozgrz. + 3x2000m (4:10-4:20, Z4) p.2' trucht + 1 km schł.; wieczorem siłownia A - Pogo 3x15, Bulgarian Split Squat 3x6x46kg, RDL 1-leg 2x6x20kg, Bench Press 2x5x77.5kg, Pull Up 2x4x12kg, Calf Hold 2x30s x12kg, Pallof Press 2x8x25kg
   distance_km: 9.5
   zone: Z4
   notes: HR do 178 bpm. Po ciężkim AZS skróć do 2x2000m
@@ -225,7 +225,7 @@ days:
   phase: build
   type: double
   title: Akcent 2 - Płotki i tempo 800m + siłownia B
-  target: Rano 2 km rozgrz. + 15 min techniki płotków 84 cm + 2x(3x300m) w 48-49s p.2'/6' + 1.2 km schł.; wieczorem siłownia B - Martwy ciąg 3x5x82.5kg, Bench Press 3x6x75kg, Pull Up 3x6x10kg, Swiss Ball Curl 3x8
+  target: Rano 2 km rozgrz. + 15 min techniki płotków 84 cm + 2x(3x300m) w 48-49s p.2'/6' + 1.2 km schł.; wieczorem siłownia B - Skok na skrzynię 3x3, Trap bar DL 3x5x87.5kg, Nordic Curl 2x6, Unoszenie kolana z linką 2x8 na nogę, Copenhagen Plank 2x30s, Seated Calf Raise 2x8x60kg, Cable Row 2x6x50kg, Ab Wheel 2x9
   distance_km: 5.0
   zone: Z5
   notes: Tempo docelowe 800m na 2:10 (65s na 400m), równe odcinki
@@ -265,7 +265,7 @@ days:
   phase: deload
   type: double
   title: Threshold LT2 (krótki) + siłownia A (Deload)
-  target: Rano 2 km rozgrz. + 3x1000m (4:10-4:20, Z4) p.2' trucht + 1 km schł.; wieczorem siłownia A - Przysiad 2x5x80kg, Bulgarian Split Squat 2x6x36kg, Seated Calf Raise 2x8x55kg, Ab Wheel 2x8
+  target: Rano 2 km rozgrz. + 3x1000m (4:10-4:20, Z4) p.2' trucht + 1 km schł.; wieczorem siłownia A - Bulgarian Split Squat 2x6x44kg, RDL 1-leg 2x6x20kg, Bench Press 2x5x77.5kg, Pull Up 2x4x12kg, Calf Hold 2x30s x12kg, Pallof Press 2x8x25kg
   distance_km: 6.5
   zone: Z4
   notes: Jedyna siłownia w tym tygodniu, tylko 2 serie
