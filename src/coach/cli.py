@@ -27,7 +27,7 @@ from coach.storage.token_store import PostgresTokenStore
 
 app = typer.Typer(
     name="coach",
-    help="Coach Gemini AI — autonomiczny asystent treningowy (Garmin + Gemini + PostgreSQL).",
+    help="Coach Gemini: autonomiczny asystent treningowy (synchronizuje Garmin, Gemini i Neon PostgreSQL).",
     no_args_is_help=True,
 )
 

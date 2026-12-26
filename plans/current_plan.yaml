@@ -13,289 +13,297 @@
 # ==============================================================================
 
 schema_version: 1
-mesocycle_id: 2026-12-21_4w
-start_date: '2026-12-21'
-end_date: '2027-01-17'
-goal: 800m (2027-05-30)
+mesocycle_id: 2026-12-28_4w
+start_date: '2026-12-28'
+end_date: '2027-01-24'
+goal: 400m ppł (2027-05-30)
 weeks:
 - week: 1
   phase: build
-  target_run_km: 22.0
-  focus: Powrót do rytmu, próg LT2 i pierwsze bodźce szybkościowe
+  target_run_km: 35.0
+  focus: Baza - próg LT2, technika płotków i rytm kroków
 - week: 2
   phase: build
-  target_run_km: 26.0
-  focus: Rozbudowa progu LT2 i interwały VO2max pod 800m
+  target_run_km: 38.0
+  focus: Baza - dłuższy próg LT2 i test 200m
 - week: 3
-  phase: peak
-  target_run_km: 23.0
-  focus: Specyfika tempa 800m/400m ppł i maksymalna jakość
+  phase: build
+  target_run_km: 40.0
+  focus: Powrót AZS, dłuższe odcinki progowe i pierwsze tempo 800m
 - week: 4
   phase: deload
-  target_run_km: 18.0
-  focus: Superkompensacja, redukcja objętości przy zachowaniu prędkości
+  target_run_km: 30.5
+  focus: Redukcja objętości i start kontrolny 200m lub 400m
 days:
-- date: '2026-12-21'
-  day: Poniedziałek
-  week: 1
-  phase: build
-  type: run
-  title: Technika biegowa i rytmy
-  target: 4 km Z1/Z2 (5:30-6:00) + skipy A/B/C + 6x100m rytmy
-  distance_km: 5.0
-  zone: Z1-Z2
-  notes: Płynność kroku i rytm płotkarski
-- date: '2026-12-22'
-  day: Wtorek
-  week: 1
-  phase: build
-  type: rest
-  title: 'Dzień wolny (Rest day) '
-  target: Pełna regeneracja, opcjonalnie rolowanie 15 min
-  distance_km: 0.0
-- date: '2026-12-23'
-  day: Środa
-  week: 1
-  phase: build
-  type: run
-  title: 'Threshold LT2 (ciągły lub odcinki) '
-  target: 2 km rozgrz. + 3x1000m (4:10-4:20, Z4) p.2' + 1 km schł.
-  distance_km: 6.0
-  zone: Z4
-  notes: Kontrola HR 171-181 bpm
-- date: '2026-12-24'
-  day: Czwartek
-  week: 1
-  phase: build
-  type: strength
-  title: 'Siłownia FBW B (Neural Priming) '
-  target: Trap bar DL 3x5x70kg, Bench Press 3x6x75kg, Pull Up 3x6x10kg
-  distance_km: 0.0
-  notes: RIR 2-3, bez wykroków i wolnej ekscentryki przed piątkiem
-- date: '2026-12-25'
-  day: Piątek
-  week: 1
-  phase: build
-  type: run
-  title: VO2max / Szybkość pod 800m
-  target: 1.5 km rozgrz. + 6x300m (<3:55/km, Z5) p.90s + 1 km schł.
-  distance_km: 4.5
-  zone: Z5
-  notes: Luźny, dynamiczny krok
-- date: '2026-12-26'
-  day: Sobota
-  week: 1
-  phase: build
-  type: strength
-  title: Siłownia FBW A
-  target: Bulgarian Split Squat 3x6x36kg, RDL 1-leg 3x6x14kg, Drop jump 3x6
-  distance_km: 0.0
-  notes: Dodatkowo Ab Wheel 3x8 i Seated Calf Raise 3x8x55kg
-- date: '2026-12-27'
-  day: Niedziela
-  week: 1
-  phase: build
-  type: run
-  title: 'Long Run (skrócony pod 800m) '
-  target: '6.5 km Z1/Z2 (5:20-5:50, HR 145-161 bpm) '
-  distance_km: 6.5
-  zone: Z1-Z2
-  notes: Nie przekraczać 45 min
 - date: '2026-12-28'
   day: Poniedziałek
-  week: 2
+  week: 1
   phase: build
   type: run
-  title: Technika biegowa i płotki
-  target: 4 km Z1/Z2 + ćwiczenia płotkarskie + 6x100m rytmy
-  distance_km: 5.5
+  title: Spokojny bieg i sprawność płotkarska
+  target: 5 km Z1/Z2 (HR do 155 bpm) + 15 min sprawności płotkarskiej bez płotków
+  distance_km: 5.0
   zone: Z1-Z2
   notes: Praca nad zakresem ruchu w biodrach
 - date: '2026-12-29'
   day: Wtorek
-  week: 2
+  week: 1
   phase: build
-  type: rest
-  title: 'Dzień wolny (Rest day) '
-  target: Regeneracja i mobilność bioder 15 min
-  distance_km: 0.0
+  type: double
+  title: Akcent 1 - Threshold LT2 + siłownia A
+  target: Rano 2 km rozgrz. + 3x6 min (4:10-4:20, Z4) p.90s trucht + 1.2 km schł.; wieczorem siłownia A - Przysiad 3x5x77.5kg, Bulgarian Split Squat 3x6x36kg, Seated Calf Raise 3x8x55kg, Ab Wheel 3x8
+  distance_km: 8.0
+  zone: Z4
+  notes: HR do 178 bpm, na śliskim biegnij na tętno. Siłownia RIR 2-3, przerwy 2-3 min
 - date: '2026-12-30'
   day: Środa
-  week: 2
+  week: 1
   phase: build
   type: run
-  title: Threshold LT2
-  target: 2 km rozgrz. + 4x1000m (4:05-4:15, Z4) p.90s + 1 km schł.
-  distance_km: 7.0
-  zone: Z4
-  notes: Progresja objętości akcentu progowego
+  title: Spokojny bieg
+  target: 5 km Z1/Z2 (HR do 155 bpm)
+  distance_km: 5.0
+  zone: Z1-Z2
+  notes: Regeneracja po progu i siłowni
 - date: '2026-12-31'
   day: Czwartek
-  week: 2
+  week: 1
   phase: build
-  type: strength
-  title: 'Siłownia FBW B (Neural Priming) '
-  target: Trap bar DL 3x6x70kg, Bench Press 3x6x75kg, Landmine Press 3x5x35kg
-  distance_km: 0.0
-  notes: RIR 2-3, dynamiczny koncentryk
+  type: run
+  title: Spokojny bieg i przebieżki
+  target: 4 km Z1/Z2 (HR do 155 bpm), w tym 6x80m w 13-14s p.60-90s marsz
+  distance_km: 4.0
+  zone: Z1-Z2
+  notes: Przebieżki luźno, bez ścigania się
 - date: '2027-01-01'
   day: Piątek
-  week: 2
+  week: 1
   phase: build
-  type: run
-  title: Interwały VO2max
-  target: 1.5 km rozgrz. + 5x400m (<3:50/km, Z5) p.2' + 1 km schł.
-  distance_km: 5.5
-  zone: Z5
-  notes: Utrzymanie wysokiej kadencji
+  type: rest
+  title: Dzień wolny (Rest day)
+  target: Pełna regeneracja, opcjonalnie mobilność bioder 15 min
+  distance_km: 0.0
 - date: '2027-01-02'
   day: Sobota
-  week: 2
+  week: 1
   phase: build
-  type: strength
-  title: Siłownia FBW A
-  target: Bulgarian Split Squat 3x6x36kg, Step Up 3x7x24kg, Cable Row 3x6x50kg
-  distance_km: 0.0
-  notes: Dodatkowo Swiss Ball Curl 3x8 i Face Pull 3x8x50kg
+  type: double
+  title: Akcent 2 - Płotki, rytm i 150m + siłownia B
+  target: Rano 2 km rozgrz. + 15 min techniki płotków 84 cm + 4x80m rytm kroków p.2' + 5x150m w 22-23s p.3' + 1.5 km schł.; wieczorem siłownia B - Martwy ciąg 3x5x77.5kg, Bench Press 3x6x75kg, Pull Up 3x6x10kg, Swiss Ball Curl 3x8
+  distance_km: 5.0
+  zone: Z5
+  notes: Policz kroki na 35 m (cel 15-17). Płotki po równo z obu nóg, pomiń na mokrym lub oblodzonym torze
 - date: '2027-01-03'
   day: Niedziela
+  week: 1
+  phase: build
+  type: run
+  title: Long Run (tlenowy)
+  target: 8 km Z1/Z2 (HR do 155 bpm)
+  distance_km: 8.0
+  zone: Z1-Z2
+  notes: Tempo swobodnej rozmowy
+- date: '2027-01-04'
+  day: Poniedziałek
   week: 2
   phase: build
   type: run
-  title: 'Long Run (tlenowy) '
-  target: '8.0 km Z1/Z2 (5:15-5:45, HR 145-161 bpm) '
-  distance_km: 8.0
-  zone: Z1-Z2
-  notes: Ok. 45-50 min luźnego biegu
-- date: '2027-01-04'
-  day: Poniedziałek
-  week: 3
-  phase: peak
-  type: run
-  title: Technika biegowa i szybkość
-  target: 3.5 km Z1/Z2 + skipy + 4x80m lotne (95% wysiłku) p.3'
-  distance_km: 4.5
-  zone: Z1-Z2
-  notes: Maksymalne rozluźnienie przy dużej prędkości
-- date: '2027-01-05'
-  day: Wtorek
-  week: 3
-  phase: peak
-  type: rest
-  title: 'Dzień wolny (Rest day) '
-  target: Pełna regeneracja układu nerwowego
-  distance_km: 0.0
-- date: '2027-01-06'
-  day: Środa
-  week: 3
-  phase: peak
-  type: run
-  title: 'Threshold LT2 (szybszy) '
-  target: 2 km rozgrz. + 3x1200m (4:05-4:12, Z4) p.2' + 1 km schł.
-  distance_km: 6.6
-  zone: Z4
-  notes: Ostre trzymanie tempa progowego
-- date: '2027-01-07'
-  day: Czwartek
-  week: 3
-  phase: peak
-  type: strength
-  title: 'Siłownia FBW B (Neural Priming) '
-  target: Trap bar DL 3x5x75kg, Bench Press 3x6x75kg, Pull Up 3x6x10kg
-  distance_km: 0.0
-  notes: RIR 2-3, lekka progresja ciężaru w DL
-- date: '2027-01-08'
-  day: Piątek
-  week: 3
-  phase: peak
-  type: run
-  title: Specyfika 800m / 400m ppł
-  target: 1.5 km rozgrz. + 2x(400m+200m) tempo 800m p.90s/5' + 1 km schł.
-  distance_km: 4.9
-  zone: Z5
-  notes: Maksymalna specyfika startowa
-- date: '2027-01-09'
-  day: Sobota
-  week: 3
-  phase: peak
-  type: strength
-  title: Siłownia FBW A
-  target: Bulgarian Split Squat 3x6x36kg, RDL 1-leg 3x6x14kg, Drop jump 3x6
-  distance_km: 0.0
-  notes: Dodatkowo Pallof Press 3x8x20kg i Calf Hold 3x30s
-- date: '2027-01-10'
-  day: Niedziela
-  week: 3
-  phase: peak
-  type: run
-  title: 'Long Run (tlenowy) '
-  target: '7.0 km Z1/Z2 (5:20-5:50, HR 145-161 bpm) '
-  distance_km: 7.0
-  zone: Z1-Z2
-  notes: Ok. 40 min regeneracyjnie
-- date: '2027-01-11'
-  day: Poniedziałek
-  week: 4
-  phase: deload
-  type: run
-  title: Technika biegowa i rytmy
-  target: 3 km Z1/Z2 + lekkie skipy + 4x100m rytmy
-  distance_km: 3.8
-  zone: Z1-Z2
-  notes: Świeżość i dynamika
-- date: '2027-01-12'
-  day: Wtorek
-  week: 4
-  phase: deload
-  type: rest
-  title: 'Dzień wolny (Rest day) '
-  target: Odpoczynek, rozciąganie statyczne
-  distance_km: 0.0
-- date: '2027-01-13'
-  day: Środa
-  week: 4
-  phase: deload
-  type: run
-  title: 'Threshold LT2 (krótki) '
-  target: 2 km rozgrz. + 2x1000m (4:05-4:15, Z4) p.2' + 1 km schł.
-  distance_km: 5.0
-  zone: Z4
-  notes: Zachowanie tempa przy niższej objętości
-- date: '2027-01-14'
-  day: Czwartek
-  week: 4
-  phase: deload
-  type: strength
-  title: 'Siłownia FBW B (Deload) '
-  target: Trap bar DL 2x5x75kg, Bench Press 2x6x75kg, Pull Up 2x6x10kg
-  distance_km: 0.0
-  notes: Obcięta liczba serii, pełny ciężar roboczy
-- date: '2027-01-15'
-  day: Piątek
-  week: 4
-  phase: deload
-  type: run
-  title: Pobudzenie szybkościowe
-  target: 1.5 km rozgrz. + 4x150m szybko i luźno p.3' + 1 km schł.
-  distance_km: 3.2
-  zone: Z5
-  notes: Utrzymanie reaktywności nerwowo-mięśniowej
-- date: '2027-01-16'
-  day: Sobota
-  week: 4
-  phase: deload
-  type: strength
-  title: 'Siłownia FBW A (Deload) '
-  target: Bulgarian Split Squat 2x6x36kg, Step Up 2x7x24kg, Drop jump 2x6
-  distance_km: 0.0
-  notes: Pełne ciężary, tylko 2 serie robocze
-- date: '2027-01-17'
-  day: Niedziela
-  week: 4
-  phase: deload
-  type: run
-  title: 'Long Run (lekki) '
-  target: '6.0 km Z1/Z2 (5:30-6:00, HR 140-155 bpm) '
+  title: Spokojny bieg i sprawność płotkarska
+  target: 6 km Z1/Z2 (HR do 155 bpm) + 15 min sprawności płotkarskiej bez płotków
   distance_km: 6.0
   zone: Z1-Z2
-  notes: Zamknięcie mezocyklu z poczuciem świeżości
+  notes: Jeszcze bez treningu AZS
+- date: '2027-01-05'
+  day: Wtorek
+  week: 2
+  phase: build
+  type: double
+  title: Akcent 1 - Threshold LT2 + siłownia A
+  target: Rano 2 km rozgrz. + 4x6 min (4:10-4:20, Z4) p.90s trucht + 1.2 km schł.; wieczorem siłownia A - Przysiad 3x5x80kg, Bulgarian Split Squat 3x6x36kg, Seated Calf Raise 3x8x55kg, Ab Wheel 3x8
+  distance_km: 9.5
+  zone: Z4
+  notes: Jedno powtórzenie więcej niż w tygodniu 1, to samo tempo. HR do 178 bpm
+- date: '2027-01-06'
+  day: Środa
+  week: 2
+  phase: build
+  type: run
+  title: Spokojny bieg
+  target: 5 km Z1/Z2 (HR do 155 bpm)
+  distance_km: 5.0
+  zone: Z1-Z2
+  notes: Regeneracja po progu i siłowni
+- date: '2027-01-07'
+  day: Czwartek
+  week: 2
+  phase: build
+  type: run
+  title: Spokojny bieg i przebieżki
+  target: 4 km Z1/Z2 (HR do 155 bpm), w tym 6x80m w 13-14s p.60-90s marsz
+  distance_km: 4.0
+  zone: Z1-Z2
+  notes: Świeżość przed testem 200m
+- date: '2027-01-08'
+  day: Piątek
+  week: 2
+  phase: build
+  type: rest
+  title: Dzień wolny (Rest day)
+  target: Pełna regeneracja, opcjonalnie mobilność bioder 15 min
+  distance_km: 0.0
+- date: '2027-01-09'
+  day: Sobota
+  week: 2
+  phase: build
+  type: double
+  title: Akcent 2 - Test 200m i płotki + siłownia B
+  target: Rano 2 km rozgrz. + 4x60m narastająco + test 1x200m p.8' + 15 min techniki płotków 84 cm + 4x150m w 22-23s p.3' + 1.5 km schł.; wieczorem siłownia B - Martwy ciąg 3x5x80kg, Bench Press 3x6x75kg, Pull Up 3x6x10kg, Swiss Ball Curl 3x8
+  distance_km: 5.0
+  zone: Z5
+  notes: Test tylko na suchym torze i bez bólu mięśni. W przeciwnym razie 5x150m w 22-23s zamiast testu
+- date: '2027-01-10'
+  day: Niedziela
+  week: 2
+  phase: build
+  type: run
+  title: Long Run (tlenowy)
+  target: 8.5 km Z1/Z2 (HR do 155 bpm)
+  distance_km: 8.5
+  zone: Z1-Z2
+  notes: Tempo swobodnej rozmowy
+- date: '2027-01-11'
+  day: Poniedziałek
+  week: 3
+  phase: build
+  type: run
+  title: Trening AZS
+  target: Trening AZS według trenera, ok. 6 km z rozgrzewką i schłodzeniem
+  distance_km: 6.0
+  zone: Z4-Z5
+  notes: Dystans szacunkowy, wpisz rzeczywisty. Liczy się jako akcent
+- date: '2027-01-12'
+  day: Wtorek
+  week: 3
+  phase: build
+  type: run
+  title: Spokojny bieg
+  target: 5.5 km Z1/Z2 (HR do 155 bpm)
+  distance_km: 5.5
+  zone: Z1-Z2
+  notes: Regeneracja po AZS
+- date: '2027-01-13'
+  day: Środa
+  week: 3
+  phase: build
+  type: double
+  title: Akcent 1 - Threshold LT2 (długie odcinki) + siłownia A
+  target: Rano 2 km rozgrz. + 3x2000m (4:10-4:20, Z4) p.2' trucht + 1 km schł.; wieczorem siłownia A - Przysiad 3x5x82.5kg, Bulgarian Split Squat 3x6x36kg, Seated Calf Raise 3x8x55kg, Ab Wheel 3x8
+  distance_km: 9.5
+  zone: Z4
+  notes: HR do 178 bpm. Po ciężkim AZS skróć do 2x2000m
+- date: '2027-01-14'
+  day: Czwartek
+  week: 3
+  phase: build
+  type: run
+  title: Spokojny bieg
+  target: 5 km Z1/Z2 (HR do 155 bpm)
+  distance_km: 5.0
+  zone: Z1-Z2
+  notes: Regeneracja po progu i siłowni
+- date: '2027-01-15'
+  day: Piątek
+  week: 3
+  phase: build
+  type: rest
+  title: Dzień wolny (Rest day)
+  target: Pełna regeneracja, opcjonalnie mobilność bioder 15 min
+  distance_km: 0.0
+- date: '2027-01-16'
+  day: Sobota
+  week: 3
+  phase: build
+  type: double
+  title: Akcent 2 - Płotki i tempo 800m + siłownia B
+  target: Rano 2 km rozgrz. + 15 min techniki płotków 84 cm + 2x(3x300m) w 48-49s p.2'/6' + 1.2 km schł.; wieczorem siłownia B - Martwy ciąg 3x5x82.5kg, Bench Press 3x6x75kg, Pull Up 3x6x10kg, Swiss Ball Curl 3x8
+  distance_km: 5.0
+  zone: Z5
+  notes: Tempo docelowe 800m na 2:10 (65s na 400m), równe odcinki
+- date: '2027-01-17'
+  day: Niedziela
+  week: 3
+  phase: build
+  type: run
+  title: Long Run (tlenowy)
+  target: 9 km Z1/Z2 (HR do 155 bpm)
+  distance_km: 9.0
+  zone: Z1-Z2
+  notes: Najdłuższy bieg tego mezocyklu
+- date: '2027-01-18'
+  day: Poniedziałek
+  week: 4
+  phase: deload
+  type: run
+  title: Trening AZS (lżejszy)
+  target: Trening AZS według trenera, ok. 5 km z rozgrzewką i schłodzeniem
+  distance_km: 5.0
+  zone: Z4-Z5
+  notes: Powiedz trenerowi o lżejszym tygodniu. Dystans szacunkowy
+- date: '2027-01-19'
+  day: Wtorek
+  week: 4
+  phase: deload
+  type: run
+  title: Spokojny bieg
+  target: 5 km Z1/Z2 (HR do 155 bpm)
+  distance_km: 5.0
+  zone: Z1-Z2
+  notes: Regeneracja po AZS
+- date: '2027-01-20'
+  day: Środa
+  week: 4
+  phase: deload
+  type: double
+  title: Threshold LT2 (krótki) + siłownia A (Deload)
+  target: Rano 2 km rozgrz. + 3x1000m (4:10-4:20, Z4) p.2' trucht + 1 km schł.; wieczorem siłownia A - Przysiad 2x5x80kg, Bulgarian Split Squat 2x6x36kg, Seated Calf Raise 2x8x55kg, Ab Wheel 2x8
+  distance_km: 6.5
+  zone: Z4
+  notes: Jedyna siłownia w tym tygodniu, tylko 2 serie
+- date: '2027-01-21'
+  day: Czwartek
+  week: 4
+  phase: deload
+  type: run
+  title: Spokojny bieg i przebieżki
+  target: 4 km Z1/Z2 (HR do 155 bpm), w tym 4x80m w 13-14s p.90s marsz
+  distance_km: 4.0
+  zone: Z1-Z2
+  notes: Świeżość przed startem
+- date: '2027-01-22'
+  day: Piątek
+  week: 4
+  phase: deload
+  type: rest
+  title: Dzień wolny (Rest day)
+  target: Pełna regeneracja, opcjonalnie mobilność bioder 15 min
+  distance_km: 0.0
+- date: '2027-01-23'
+  day: Sobota
+  week: 4
+  phase: deload
+  type: run
+  title: Start kontrolny 200m lub 400m
+  target: 2 km rozgrz. + 4x60m narastająco + 200m lub 400m na maksa + 1.2 km schł.
+  distance_km: 4.0
+  zone: Z5
+  notes: Halowe Zawody Kontrolne WMOZLA 23-24.01, sprawdź program i zapisy. Bez startu zrób test 300m na stadionie. Przy starcie w niedzielę zamień dni
+- date: '2027-01-24'
+  day: Niedziela
+  week: 4
+  phase: deload
+  type: run
+  title: Long Run (lekki)
+  target: 6 km Z1/Z2 (HR do 155 bpm)
+  distance_km: 6.0
+  zone: Z1-Z2
+  notes: Zamknięcie mezocyklu

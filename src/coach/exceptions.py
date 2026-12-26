@@ -1,4 +1,4 @@
-"""Płaska hierarchia wyjątków domenowych i operacyjnych."""
+"""Wyjątki aplikacji, wszystkie dziedziczą po CoachError."""
 
 from __future__ import annotations
 

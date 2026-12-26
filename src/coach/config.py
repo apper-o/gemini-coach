@@ -15,7 +15,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 from coach.exceptions import ConfigError
 
 PhaseName = Literal["base", "build", "peak", "deload", "taper", "race"]
-DAYS_PL: tuple[str, ...] = (
+DAYS_PL = (
     "Poniedziałek",
     "Wtorek",
     "Środa",
